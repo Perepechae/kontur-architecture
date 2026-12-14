@@ -26,9 +26,9 @@ jobs:
     permissions:
       contents: read
       pages: read
-    env:
-      QA_OUTPUT_DIR: ${{ runner.temp }}/kontur-qa
     steps:
+      - name: Set the QA output directory
+        run: printf '%s\n' "QA_OUTPUT_DIR=$RUNNER_TEMP/kontur-qa" >> "$GITHUB_ENV"
       - name: Check out reviewed source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
