@@ -1,0 +1,831 @@
+{
+  "title": "КОНТУР — проверка прав на окончательный набор фотографий перед публикацией",
+  "date": "2026-12-14",
+  "intended_repository": "Perepechae/kontur-architecture",
+  "publication_performed": false,
+  "scope": "Текущий набор из 8 фотографий: 6 сохранённых архивных копий и 2 новых оригинала Commons. Подтверждены идентичность, фотографы и CC-лицензии; архитектура, самостоятельные предметы и договорные правила посещения рассмотрены отдельно. Всемирная очистка любых прав не заявляется.",
+  "summary": {
+    "photographs": 8,
+    "sources_and_photographer_licenses_confirmed": 8,
+    "original_downloads_hash_verified": 8,
+    "retained_handoff_inputs": 6,
+    "embedded_exact_originals": 4,
+    "embedded_resized_same_frame": 2,
+    "new_commons_original_inputs": 2,
+    "base_commit_recommendations": {
+      "retain": 6,
+      "replace": 2
+    },
+    "new_replacement_originals_hash_verified": 2,
+    "full_underlying_rights_clearance_established": false
+  },
+  "photos": [
+    {
+      "key": "pines",
+      "title": "Villa Mairea, 3.jpg",
+      "caption_ru": "Вилла Майреа. Фасад и входной навес.",
+      "author": "Ninara",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Villa_Mairea%2C_3.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_photo_date": "2016-05-08 14:20:32",
+      "source_original_dimensions": [
+        3099,
+        1613
+      ],
+      "embedded_dimensions": [
+        3099,
+        1613
+      ],
+      "source_sha1": "fb113127a60a0beda42c99b7e011d5c2f9749a2b",
+      "embedded_sha256": "730e8f6e63d94d131618a51b3a98fd372853042ab5f850d45550cbe80d158335",
+      "downloaded_original_sha256": "730e8f6e63d94d131618a51b3a98fd372853042ab5f850d45550cbe80d158335",
+      "photographer_license_confirmed_from_source": true,
+      "original_download_verified_by_api_sha1": true,
+      "copy_relation": "exact_original_bytes",
+      "normalized_comparison": {
+        "comparison_dimensions": [
+          768,
+          400
+        ],
+        "method": "EXIF-transpose each image; resize full frame to common 768px-wide canvas using Pillow LANCZOS; compare RGB pixels. No crop/translation/color adjustment.",
+        "mean_absolute_rgb_error_0_255": 0.0,
+        "psnr_db": "identical",
+        "pearson_rgb_correlation": 1.0
+      },
+      "responsive_variant_count": 15,
+      "variant_license": "CC BY 2.0",
+      "changes": [
+        "Нормализация EXIF-ориентации и перевод в sRGB.",
+        "Уменьшение Lanczos3 без увеличения разрешения; исходные пропорции сохранены.",
+        "Перекодирование в AVIF, WebP и JPEG; удаление EXIF/IPTC/XMP. Авторство и лицензии сохранены в открытом реестре и на странице атрибуции.",
+        "Нет сгенерированных фрагментов, ретуши или записанного в файл кадрирования. Видимый кроп при вёрстке задаётся CSS; презентационные кадры дополнительно уменьшаются и могут кадрироваться.",
+        "Варианты отдельных фотографий сохраняют исходную CC-лицензию, в том числе ShareAlike."
+      ],
+      "underlying_rights_clearance": "assessed_with_stated_limits; no worldwide all-rights clearance claimed",
+      "unresolved": "Исторические условия допуска фотографа не документированы. Полное международное освобождение всех прав не установлено.",
+      "policy_urls": [
+        "https://villamairea.fi/en/researchers-and-media/"
+      ],
+      "input_origin": "provided-figma-embedded-copy",
+      "base_commit_image_decision": "retain",
+      "current_photo_recommendation": "retain",
+      "confirmed": [
+        "Фотографическая CC-лицензия подтверждена повторно.",
+        "Общий вопрос разрешения изображения самого здания в финском праве имеет основание в §25a."
+      ],
+      "open_questions": [
+        "Исторические условия допуска фотографа не документированы.",
+        "Полное международное освобождение всех прав не установлено."
+      ],
+      "remaining_risk_class": "no_specific_material_obstacle_identified",
+      "architecture_assessment": "§25a отдельно разрешает изображение здания; содержание кадра — фасад, а не самостоятельное произведение искусства.",
+      "independent_objects_assessment": "Самостоятельное произведение искусства как основной сюжет не выявлено.",
+      "visitor_contract_assessment": "Условия съёмки 2016 года не получены. Нынешние правила посещения не приняты за договор с последующим пользователем.",
+      "primary_source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Villa_Mairea%2C_3.jpg",
+        "https://www.finlex.fi/fi/lainsaadanto/1961/404",
+        "https://villamairea.fi/en/researchers-and-media/"
+      ],
+      "source_api_rechecked_on": "2026-12-14"
+    },
+    {
+      "key": "pines-interior",
+      "title": "Villa Mairea interior.jpg",
+      "caption_ru": "Вилла Майреа. Интерьер с камином.",
+      "author": "Frans Drewniak",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Villa_Mairea_interior.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_photo_date": "2003-05-11 16:15",
+      "source_original_dimensions": [
+        1920,
+        2560
+      ],
+      "embedded_dimensions": [
+        1920,
+        2560
+      ],
+      "source_sha1": "8641c18dff8d04a3970a5c8c9d616154fcb565bc",
+      "embedded_sha256": "bc0c2a651b6a6c1af95375a161aa55008439555f58ed6b347d3aeb78c4c24a59",
+      "downloaded_original_sha256": "bc0c2a651b6a6c1af95375a161aa55008439555f58ed6b347d3aeb78c4c24a59",
+      "photographer_license_confirmed_from_source": true,
+      "original_download_verified_by_api_sha1": true,
+      "copy_relation": "exact_original_bytes",
+      "normalized_comparison": {
+        "comparison_dimensions": [
+          768,
+          1024
+        ],
+        "method": "EXIF-transpose each image; resize full frame to common 768px-wide canvas using Pillow LANCZOS; compare RGB pixels. No crop/translation/color adjustment.",
+        "mean_absolute_rgb_error_0_255": 0.0,
+        "psnr_db": "identical",
+        "pearson_rgb_correlation": 1.0
+      },
+      "responsive_variant_count": 12,
+      "variant_license": "CC BY-SA 2.0",
+      "changes": [
+        "Нормализация EXIF-ориентации и перевод в sRGB.",
+        "Уменьшение Lanczos3 без увеличения разрешения; исходные пропорции сохранены.",
+        "Перекодирование в AVIF, WebP и JPEG; удаление EXIF/IPTC/XMP. Авторство и лицензии сохранены в открытом реестре и на странице атрибуции.",
+        "Нет сгенерированных фрагментов, ретуши или записанного в файл кадрирования. Видимый кроп при вёрстке задаётся CSS; презентационные кадры дополнительно уменьшаются и могут кадрироваться.",
+        "Варианты отдельных фотографий сохраняют исходную CC-лицензию, в том числе ShareAlike."
+      ],
+      "underlying_rights_clearance": "assessed_with_stated_limits; no worldwide all-rights clearance claimed",
+      "unresolved": "Исторические условия допуска 2003 года. Происхождение и права на каждый отдельно изображённый предмет.",
+      "policy_urls": [
+        "https://villamairea.fi/en/researchers-and-media/"
+      ],
+      "input_origin": "provided-figma-embedded-copy",
+      "base_commit_image_decision": "retain",
+      "current_photo_recommendation": "retain",
+      "confirmed": [
+        "CC BY-SA 2.0 на конкретный кадр подтверждена.",
+        "Нет основания объявлять любой интерьер здания автоматически запрещённым по §25a."
+      ],
+      "open_questions": [
+        "Исторические условия допуска 2003 года.",
+        "Происхождение и права на каждый отдельно изображённый предмет."
+      ],
+      "remaining_risk_class": "bounded_residual",
+      "architecture_assessment": "§25a не содержит ограничения только наружными видами. Применение к общему архитектурному интерьеру — правовая оценка, а не отдельный release.",
+      "independent_objects_assessment": "§25 допускает подчинённое включение экземпляров искусства при передаче с согласия автора. История каждого небольшого предмета не восстановлена. Визуально не выявлена отдельная предметная репродукция.",
+      "visitor_contract_assessment": "Съёмка 2003 года; нынешний запрет интерьеров не доказывает нарушение исторических условий. Downstream договорная обязанность не установлена.",
+      "primary_source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Villa_Mairea_interior.jpg",
+        "https://www.finlex.fi/fi/lainsaadanto/1961/404",
+        "https://villamairea.fi/en/researchers-and-media/"
+      ],
+      "source_api_rechecked_on": "2026-12-14"
+    },
+    {
+      "key": "interior",
+      "title": "Eames House Interior.jpg",
+      "caption_ru": "Дом Имзов. Двусветная гостиная.",
+      "author": "edward stojakovic",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eames_House_Interior.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_photo_date": "2014-05-12 14:55:35",
+      "source_original_dimensions": [
+        4000,
+        3000
+      ],
+      "embedded_dimensions": [
+        4000,
+        3000
+      ],
+      "source_sha1": "183b7b49ed5ec14318ad8b06b22f5684f891b859",
+      "embedded_sha256": "c5642bf4427a10aecb0d80ad28e643e52d257b63750529cbdd89032868ff2da0",
+      "downloaded_original_sha256": "c5642bf4427a10aecb0d80ad28e643e52d257b63750529cbdd89032868ff2da0",
+      "photographer_license_confirmed_from_source": true,
+      "original_download_verified_by_api_sha1": true,
+      "copy_relation": "exact_original_bytes",
+      "normalized_comparison": {
+        "comparison_dimensions": [
+          768,
+          576
+        ],
+        "method": "EXIF-transpose each image; resize full frame to common 768px-wide canvas using Pillow LANCZOS; compare RGB pixels. No crop/translation/color adjustment.",
+        "mean_absolute_rgb_error_0_255": 0.0,
+        "psnr_db": "identical",
+        "pearson_rgb_correlation": 1.0
+      },
+      "responsive_variant_count": 15,
+      "variant_license": "CC BY 2.0",
+      "changes": [
+        "Нормализация EXIF-ориентации и перевод в sRGB.",
+        "Уменьшение Lanczos3 без увеличения разрешения; исходные пропорции сохранены.",
+        "Перекодирование в AVIF, WebP и JPEG; удаление EXIF/IPTC/XMP. Авторство и лицензии сохранены в открытом реестре и на странице атрибуции.",
+        "Нет сгенерированных фрагментов, ретуши или записанного в файл кадрирования. Видимый кроп при вёрстке задаётся CSS; презентационные кадры дополнительно уменьшаются и могут кадрироваться.",
+        "Варианты отдельных фотографий сохраняют исходную CC-лицензию, в том числе ShareAlike."
+      ],
+      "underlying_rights_clearance": "assessed_with_stated_limits; no worldwide all-rights clearance claimed",
+      "unresolved": "Историческое разрешение на съёмку/договор фотографа. Индивидуальные права на второстепенные предметы. Американский анализ здания не заменяет проверки иных юрисдикций.",
+      "policy_urls": [
+        "https://eamesfoundation.org/about/contact/"
+      ],
+      "input_origin": "provided-figma-embedded-copy",
+      "base_commit_image_decision": "retain",
+      "current_photo_recommendation": "retain",
+      "confirmed": [
+        "Фотографическая лицензия BY 2.0 и файл подтверждены.",
+        "Общий тезис об обязательной охране этого здания как архитектурного произведения в США не подтверждается законом."
+      ],
+      "open_questions": [
+        "Историческое разрешение на съёмку/договор фотографа.",
+        "Индивидуальные права на второстепенные предметы.",
+        "Американский анализ здания не заменяет проверки иных юрисдикций."
+      ],
+      "remaining_risk_class": "bounded_residual",
+      "architecture_assessment": "Дом завершён в 1949 году. Архитектурная категория США по 37 CFR 202.11(d)(3) не распространяется на построенное до 1990 здание; Circular41 отделяет интерьерную расстановку от архитектурного copyright.",
+      "independent_objects_assessment": "Мебель, книги и декоративные предметы видны в общем виде. Отделимые художественные элементы могут охраняться; полная предметная инвентаризация не выполнена. Конкретная самостоятельная репродукция искусства не выявлена.",
+      "visitor_contract_assessment": "Исторические разрешения/условия 2014 года не получены. Нынешнее ограничение посетителя не перенесено автоматически на повторного пользователя CC.",
+      "primary_source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Eames_House_Interior.jpg",
+        "https://www.copyright.gov/title37/202/37cfr202-11.html",
+        "https://www.copyright.gov/circs/circ41.pdf",
+        "https://copyright.gov/register/va-useful.html",
+        "https://eamesfoundation.org/eames-house/history/",
+        "https://eamesfoundation.org/eames-house/visit/"
+      ],
+      "source_api_rechecked_on": "2026-12-14"
+    },
+    {
+      "key": "eames-detail",
+      "title": "Eames House (14018540829).jpg",
+      "caption_ru": "Дом Имзов. Фасад со стальным каркасом и панелями.",
+      "author": "edward stojakovic",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eames_House_%2814018540829%29.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_photo_date": "2014-05-12 14:50:24",
+      "source_original_dimensions": [
+        4000,
+        3000
+      ],
+      "embedded_dimensions": [
+        4000,
+        3000
+      ],
+      "source_sha1": "b4ff4fee085bb4b6d1788709f7fcdd290374f43a",
+      "embedded_sha256": "e52a51337f59f6f4be71b63534a2314ac8900bf62fd9e3e4d6a6b85de86026ad",
+      "downloaded_original_sha256": "e52a51337f59f6f4be71b63534a2314ac8900bf62fd9e3e4d6a6b85de86026ad",
+      "photographer_license_confirmed_from_source": true,
+      "original_download_verified_by_api_sha1": true,
+      "copy_relation": "exact_original_bytes",
+      "normalized_comparison": {
+        "comparison_dimensions": [
+          768,
+          576
+        ],
+        "method": "EXIF-transpose each image; resize full frame to common 768px-wide canvas using Pillow LANCZOS; compare RGB pixels. No crop/translation/color adjustment.",
+        "mean_absolute_rgb_error_0_255": 0.0,
+        "psnr_db": "identical",
+        "pearson_rgb_correlation": 1.0
+      },
+      "responsive_variant_count": 15,
+      "variant_license": "CC BY 2.0",
+      "changes": [
+        "Нормализация EXIF-ориентации и перевод в sRGB.",
+        "Уменьшение Lanczos3 без увеличения разрешения; исходные пропорции сохранены.",
+        "Перекодирование в AVIF, WebP и JPEG; удаление EXIF/IPTC/XMP. Авторство и лицензии сохранены в открытом реестре и на странице атрибуции.",
+        "Нет сгенерированных фрагментов, ретуши или записанного в файл кадрирования. Видимый кроп при вёрстке задаётся CSS; презентационные кадры дополнительно уменьшаются и могут кадрироваться.",
+        "Варианты отдельных фотографий сохраняют исходную CC-лицензию, в том числе ShareAlike."
+      ],
+      "underlying_rights_clearance": "assessed_with_stated_limits; no worldwide all-rights clearance claimed",
+      "unresolved": "Исторические условия съёмки. Международная очистка всех возможных прав не заявляется.",
+      "policy_urls": [
+        "https://eamesfoundation.org/about/contact/"
+      ],
+      "input_origin": "provided-figma-embedded-copy",
+      "base_commit_image_decision": "retain",
+      "current_photo_recommendation": "retain",
+      "confirmed": [
+        "Уточнена идентификация: это наружный фасад.",
+        "CC BY 2.0 и идентичность файла подтверждены."
+      ],
+      "open_questions": [
+        "Исторические условия съёмки.",
+        "Международная очистка всех возможных прав не заявляется."
+      ],
+      "remaining_risk_class": "no_specific_material_obstacle_identified",
+      "architecture_assessment": "Тот же дом 1949 года и норма о построенных до 1990 года зданиях.",
+      "independent_objects_assessment": "Сюжет — фасад, не самостоятельная картина/скульптура и не интерьер.",
+      "visitor_contract_assessment": "Исторический договор 2014 года не установлен; современная политика личного использования относится к посещению, обязательство downstream не доказано.",
+      "primary_source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Eames_House_%2814018540829%29.jpg",
+        "https://www.copyright.gov/title37/202/37cfr202-11.html",
+        "https://www.copyright.gov/circs/circ41.pdf",
+        "https://eamesfoundation.org/eames-house/history/",
+        "https://eamesfoundation.org/eames-house/visit/"
+      ],
+      "source_api_rechecked_on": "2026-12-14"
+    },
+    {
+      "key": "field",
+      "title": "Approaching Farnsworth House by Mies Van Der Rohe-2.jpg",
+      "caption_ru": "Дом Фарнсуорт. Вид среди деревьев.",
+      "author": "Victor Grigas",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Approaching_Farnsworth_House_by_Mies_Van_Der_Rohe-2.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_photo_date": "2013-11-09",
+      "source_original_dimensions": [
+        5596,
+        3731
+      ],
+      "embedded_dimensions": [
+        4096,
+        2730
+      ],
+      "source_sha1": "49f9c2d2a8b94af9e7a85f74b3a6929b0f9e7c90",
+      "embedded_sha256": "6f9b80db70216ca4638ee8b9ccf84b437a918bb9b06f3daac4c07ccaf41b90e0",
+      "downloaded_original_sha256": "8b867f480458a84b1133a4a6c6ebfda20280eb676777dd0dfd774b6f0bf1c673",
+      "photographer_license_confirmed_from_source": true,
+      "original_download_verified_by_api_sha1": true,
+      "copy_relation": "resized_copy_visually_and_numerically_matched",
+      "normalized_comparison": {
+        "comparison_dimensions": [
+          768,
+          512
+        ],
+        "method": "EXIF-transpose each image; resize full frame to common 768px-wide canvas using Pillow LANCZOS; compare RGB pixels. No crop/translation/color adjustment.",
+        "mean_absolute_rgb_error_0_255": 0.762808,
+        "psnr_db": 47.158927,
+        "pearson_rgb_correlation": 0.999876997
+      },
+      "responsive_variant_count": 15,
+      "variant_license": "CC BY-SA 3.0",
+      "changes": [
+        "Нормализация EXIF-ориентации и перевод в sRGB.",
+        "Уменьшение Lanczos3 без увеличения разрешения; исходные пропорции сохранены.",
+        "Перекодирование в AVIF, WebP и JPEG; удаление EXIF/IPTC/XMP. Авторство и лицензии сохранены в открытом реестре и на странице атрибуции.",
+        "Нет сгенерированных фрагментов, ретуши или записанного в файл кадрирования. Видимый кроп при вёрстке задаётся CSS; презентационные кадры дополнительно уменьшаются и могут кадрироваться.",
+        "Варианты отдельных фотографий сохраняют исходную CC-лицензию, в том числе ShareAlike."
+      ],
+      "underlying_rights_clearance": "assessed_with_stated_limits; no worldwide all-rights clearance claimed",
+      "unresolved": "Исторические условия допуска фотографа. Международная очистка всех прав не установлена.",
+      "policy_urls": [
+        "https://edithfarnsworthhouse.org/photography/"
+      ],
+      "input_origin": "provided-figma-embedded-copy",
+      "base_commit_image_decision": "retain",
+      "current_photo_recommendation": "retain",
+      "confirmed": [
+        "Лицензия BY-SA 3.0 и оригинальный SHA-1 подтверждены.",
+        "Нет основания применять текущую договорную политику как автоматическую отмену CC."
+      ],
+      "open_questions": [
+        "Исторические условия допуска фотографа.",
+        "Международная очистка всех прав не установлена."
+      ],
+      "remaining_risk_class": "no_specific_material_obstacle_identified",
+      "architecture_assessment": "Дом завершён в 1951 году; категория архитектурных произведений США не охватывает эту построенную до 1990 года архитектуру.",
+      "independent_objects_assessment": "Сюжет — здание, деревья и территория. Отдельная репродукция искусства не выявлена.",
+      "visitor_contract_assessment": "Современная политика связывает принятие условий с посещением территории. Договор/разрешение 2013 года не получены, отсутствие разрешения не доказано; автоматическая обязанность downstream не установлена.",
+      "primary_source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Approaching_Farnsworth_House_by_Mies_Van_Der_Rohe-2.jpg",
+        "https://www.copyright.gov/title37/202/37cfr202-11.html",
+        "https://www.copyright.gov/circs/circ41.pdf",
+        "https://savingplaces.org/stories/the-past-present-future-of-farnsworth-house",
+        "https://edithfarnsworthhouse.org/photography/"
+      ],
+      "source_api_rechecked_on": "2026-12-14"
+    },
+    {
+      "key": "farnsworth-detail",
+      "title": "Farnsworth House by Mies Van Der Rohe - interior.jpg",
+      "caption_ru": "Дом Фарнсуорт. Интерьер и вид в сад.",
+      "author": "Victor Grigas",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_photo_date": "2013-11-09",
+      "source_original_dimensions": [
+        5760,
+        3840
+      ],
+      "embedded_dimensions": [
+        4096,
+        2730
+      ],
+      "source_sha1": "d4cda72e611dda69076b5f97d703a19ec7266df0",
+      "embedded_sha256": "73d6397739e9c8f66aa52b6614edf23fa38efc7ec890560b067a2fa378283c68",
+      "downloaded_original_sha256": "20574dcad8a9c6711b4b8073f65156b5fc674f9fc53459ed87ccd63e3121e5b7",
+      "photographer_license_confirmed_from_source": true,
+      "original_download_verified_by_api_sha1": true,
+      "copy_relation": "resized_copy_visually_and_numerically_matched",
+      "normalized_comparison": {
+        "comparison_dimensions": [
+          768,
+          512
+        ],
+        "method": "EXIF-transpose each image; resize full frame to common 768px-wide canvas using Pillow LANCZOS; compare RGB pixels. No crop/translation/color adjustment.",
+        "mean_absolute_rgb_error_0_255": 0.550572,
+        "psnr_db": 49.339643,
+        "pearson_rgb_correlation": 0.999877305
+      },
+      "responsive_variant_count": 15,
+      "variant_license": "CC BY-SA 3.0",
+      "changes": [
+        "Нормализация EXIF-ориентации и перевод в sRGB.",
+        "Уменьшение Lanczos3 без увеличения разрешения; исходные пропорции сохранены.",
+        "Перекодирование в AVIF, WebP и JPEG; удаление EXIF/IPTC/XMP. Авторство и лицензии сохранены в открытом реестре и на странице атрибуции.",
+        "Нет сгенерированных фрагментов, ретуши или записанного в файл кадрирования. Видимый кроп при вёрстке задаётся CSS; презентационные кадры дополнительно уменьшаются и могут кадрироваться.",
+        "Варианты отдельных фотографий сохраняют исходную CC-лицензию, в том числе ShareAlike."
+      ],
+      "underlying_rights_clearance": "assessed_with_stated_limits; no worldwide all-rights clearance claimed",
+      "unresolved": "Права на каждую отдельную второстепенную вещь не инвентаризированы. Исторический договор фотографа.",
+      "policy_urls": [
+        "https://edithfarnsworthhouse.org/photography/"
+      ],
+      "input_origin": "provided-figma-embedded-copy",
+      "base_commit_image_decision": "retain",
+      "current_photo_recommendation": "retain",
+      "confirmed": [
+        "Лицензия BY-SA 3.0 и идентичность оригинала подтверждены.",
+        "Архитектурный copyright и самостоятельные предметы разделены."
+      ],
+      "open_questions": [
+        "Права на каждую отдельную второстепенную вещь не инвентаризированы.",
+        "Исторический договор фотографа."
+      ],
+      "remaining_risk_class": "bounded_residual",
+      "architecture_assessment": "Здание 1951 года; применим анализ отдельной архитектурной категории США до 1990 года.",
+      "independent_objects_assessment": "Мебель и светильники как полезные предметы не автоматически полностью лишены охраны; отделимые художественные элементы рассматриваются отдельно. В существующем широком кадрировании не выявлена самостоятельная репродукция отдельного произведения.",
+      "visitor_contract_assessment": "Разрешение 2013 года не восстановлено. Посетительские правила Farnsworth не перенесены автоматически на последующего пользователя.",
+      "primary_source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior.jpg",
+        "https://www.copyright.gov/title37/202/37cfr202-11.html",
+        "https://www.copyright.gov/circs/circ41.pdf",
+        "https://copyright.gov/register/va-useful.html",
+        "https://savingplaces.org/stories/the-past-present-future-of-farnsworth-house",
+        "https://edithfarnsworthhouse.org/photography/"
+      ],
+      "source_api_rechecked_on": "2026-12-14"
+    },
+    {
+      "key": "apartment",
+      "title": "Brno-vila-Tugendhat-ze-zahrady2023.jpg",
+      "caption_ru": "Вилла Тугендхат. садовый фасад.",
+      "author": "Ben Skála",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brno-vila-Tugendhat-ze-zahrady2023.jpg",
+      "source_download_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Brno-vila-Tugendhat-ze-zahrady2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_photo_date": "2023-08-11 14:53:45",
+      "source_original_dimensions": [
+        5568,
+        3712
+      ],
+      "source_sha1": "44ca09a7bc17277b9cc0c9e43abb90afad2d09e7",
+      "input_origin": "wikimedia-commons-original",
+      "input_dimensions": [
+        5568,
+        3712
+      ],
+      "input_sha1": "44ca09a7bc17277b9cc0c9e43abb90afad2d09e7",
+      "input_sha256": "9a51d1ecded00b0309b1e98f373b73a98ff82382a3ba9c5ef9b0c3dc850aa555",
+      "downloaded_original_sha256": "9a51d1ecded00b0309b1e98f373b73a98ff82382a3ba9c5ef9b0c3dc850aa555",
+      "photographer_license_confirmed_from_source": true,
+      "original_download_verified_by_api_sha1": true,
+      "copy_relation": "new_commons_original_bytes",
+      "responsive_variant_count": 15,
+      "variant_license": "CC BY-SA 4.0",
+      "changes": [
+        "Нормализация EXIF-ориентации и перевод в sRGB.",
+        "Уменьшение Lanczos3 без увеличения разрешения; исходные пропорции сохранены.",
+        "Перекодирование в AVIF, WebP и JPEG; удаление EXIF/IPTC/XMP. Авторство и лицензии сохранены в открытом реестре и на странице атрибуции.",
+        "Нет сгенерированных фрагментов, ретуши или записанного в файл кадрирования. Видимый кроп при вёрстке задаётся CSS; презентационные кадры дополнительно уменьшаются и могут кадрироваться.",
+        "Варианты отдельных фотографий сохраняют исходную CC-лицензию, в том числе ShareAlike."
+      ],
+      "base_commit_image_decision": "replace",
+      "current_photo_recommendation": "use_selected_replacement",
+      "confirmed": [
+        "Автор заявил own work и BY-SA 4.0.",
+        "Скачан оригинал 5568×3712, SHA-1 совпал с API.",
+        "Это садовый наружный вид той же виллы.",
+        "Музей объявил свободный вход с 01.04.2023, раньше даты фото.",
+        "Музей подтверждает негидируемое посещение и проход также со стороны виллы Лёв-Беер."
+      ],
+      "open_questions": [
+        "Специальное юридическое/кадастровое определение сада как public place для §33 не найдено.",
+        "Свободный вход сам по себе не доказывает неограниченный общественный статус.",
+        "Часы работы, ограда и музейные правила сохраняются; налоговая методика — только дополнительный контекст, не решение по copyright."
+      ],
+      "unresolved": "Специальное юридическое/кадастровое определение сада как public place для §33 не найдено. Свободный вход сам по себе не доказывает неограниченный общественный статус. Часы работы, ограда и музейные правила сохраняются; налоговая методика — только дополнительный контекст, не решение по copyright.",
+      "remaining_risk_class": "public_place_inference_not_plot_specific_legal_determination",
+      "architecture_assessment": "Вывод о применимости §33 поддержан открытым наружным пространством и публичным режимом посещения; это явно обозначенная inference, не абсолютная гарантия.",
+      "independent_objects_assessment": "Нет самостоятельного музейного интерьерного произведения как главного сюжета. Вдали есть небольшие посетители; не использовать кропы как их портреты или утверждение одобрения.",
+      "visitor_contract_assessment": "The historical photographer visit contract is not established as an automatic obligation binding all downstream Commons reusers. No museum release has been obtained or claimed.",
+      "underlying_rights_clearance": "assessed_with_stated_limits; no worldwide all-rights clearance claimed",
+      "primary_source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Brno-vila-Tugendhat-ze-zahrady2023.jpg",
+        "https://www.mk.gov.cz/doc/cms_library/czech-republics-copyright-act-no-121_2000-as-amended_last-no-218_2025unofficial-010725_corr160226-21322.pdf",
+        "https://www.vilatugendhat.cz/zahrada-vily-od-1-dubna-pristupna-zdarma/",
+        "https://www.vilatugendhat.cz/en/tour/zahrada-a-expozice/",
+        "https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/29264-25_MP_pozemky_verejne_prostranstvi.pdf"
+      ],
+      "source_api_rechecked_on": "2026-12-14"
+    },
+    {
+      "key": "tugendhat-detail",
+      "title": "Brno, Černá Pole, Černopolní, vila Tugendhat (02).jpg",
+      "caption_ru": "Вилла Тугендхат. входной фасад с улицы Чернопольни.",
+      "author": "Harold",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brno,_%C4%8Cern%C3%A1_Pole,_%C4%8Cernopoln%C3%AD,_vila_Tugendhat_(02).jpg",
+      "source_download_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Brno%2C_%C4%8Cern%C3%A1_Pole%2C_%C4%8Cernopoln%C3%AD%2C_vila_Tugendhat_%2802%29.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_photo_date": "2012-05-31 10:26:43",
+      "source_original_dimensions": [
+        3888,
+        2592
+      ],
+      "source_sha1": "f5080716911d579ee9c0728171f70d9eac66faaf",
+      "input_origin": "wikimedia-commons-original",
+      "input_dimensions": [
+        3888,
+        2592
+      ],
+      "input_sha1": "f5080716911d579ee9c0728171f70d9eac66faaf",
+      "input_sha256": "5deb133b071d8a946b88f2e59b200ce04dd668842e35b43c2b5e2826ef244c2c",
+      "downloaded_original_sha256": "5deb133b071d8a946b88f2e59b200ce04dd668842e35b43c2b5e2826ef244c2c",
+      "photographer_license_confirmed_from_source": true,
+      "original_download_verified_by_api_sha1": true,
+      "copy_relation": "new_commons_original_bytes",
+      "responsive_variant_count": 15,
+      "variant_license": "CC BY-SA 3.0",
+      "changes": [
+        "Нормализация EXIF-ориентации и перевод в sRGB.",
+        "Уменьшение Lanczos3 без увеличения разрешения; исходные пропорции сохранены.",
+        "Перекодирование в AVIF, WebP и JPEG; удаление EXIF/IPTC/XMP. Авторство и лицензии сохранены в открытом реестре и на странице атрибуции.",
+        "Нет сгенерированных фрагментов, ретуши или записанного в файл кадрирования. Видимый кроп при вёрстке задаётся CSS; презентационные кадры дополнительно уменьшаются и могут кадрироваться.",
+        "Варианты отдельных фотографий сохраняют исходную CC-лицензию, в том числе ShareAlike."
+      ],
+      "base_commit_image_decision": "replace",
+      "current_photo_recommendation": "use_selected_replacement",
+      "confirmed": [
+        "Автор заявил own work и BY-SA 3.0.",
+        "Оригинал 3888×2592, SHA-1 совпал с API.",
+        "Карточка указывает координаты камеры 49.207342,16.616323 у улицы Černopolní.",
+        "Наружный уличный сюжет соответствует более прямому сценарию §33."
+      ],
+      "open_questions": [
+        "Не заявляется полная правовая определённость для всех стран."
+      ],
+      "unresolved": "Не заявляется полная правовая определённость для всех стран.",
+      "remaining_risk_class": "no_specific_material_obstacle_identified",
+      "architecture_assessment": "Постоянная архитектура, видимая с улицы; §33 прямо включает улицу и дальнейшее использование. Нет зависимости от допуска в музейный интерьер.",
+      "independent_objects_assessment": "Нет самостоятельных музейных предметов как сюжета; в кадре нет выделенных людей и автомобилей.",
+      "visitor_contract_assessment": "The historical photographer visit contract is not established as an automatic obligation binding all downstream Commons reusers. No museum release has been obtained or claimed.",
+      "underlying_rights_clearance": "assessed_with_stated_limits; no worldwide all-rights clearance claimed",
+      "primary_source_urls": [
+        "https://commons.wikimedia.org/wiki/File:Brno,_%C4%8Cern%C3%A1_Pole,_%C4%8Cernopoln%C3%AD,_vila_Tugendhat_(02).jpg",
+        "https://www.mk.gov.cz/doc/cms_library/czech-republics-copyright-act-no-121_2000-as-amended_last-no-218_2025unofficial-010725_corr160226-21322.pdf"
+      ],
+      "source_api_rechecked_on": "2026-12-14"
+    }
+  ],
+  "location_policy_checks": [
+    {
+      "object": "Вилла Майреа",
+      "keys": [
+        "pines",
+        "pines-interior"
+      ],
+      "url": "https://villamairea.fi/en/researchers-and-media/",
+      "source_title": "Villa Mairea Foundation: Researchers and media",
+      "observed_rule": "Современная страница запрещает съёмку интерьера и использование здания как съёмочной площадки.",
+      "assessment": "Не устанавливает условия снимка 2003 года, не отменяет автоматически CC и не доказывает downstream договорную обязанность."
+    },
+    {
+      "object": "Дом Имзов",
+      "keys": [
+        "interior",
+        "eames-detail"
+      ],
+      "url": "https://eamesfoundation.org/eames-house/visit/",
+      "source_title": "Charles & Ray Eames Foundation: Visit",
+      "observed_rule": "Современные правила посетителя допускают личную наружную съёмку/съёмку студии и запрещают съёмку жилого интерьера, включая через окна.",
+      "retrieval_note": "official_full_search_representation; direct contact page omitted FAQ",
+      "assessment": "Исторические условия 2014 года не восстановлены; автоматическая обязанность последующего пользователя CC не установлена."
+    },
+    {
+      "object": "Дом Фарнсуорт",
+      "keys": [
+        "field",
+        "farnsworth-detail"
+      ],
+      "url": "https://edithfarnsworthhouse.org/photography/",
+      "source_title": "Edith Farnsworth House: Photography Policy",
+      "observed_rule": "Нынешняя политика связывает принятие условий с посещением территории, разрешает личную наружную съёмку и предусматривает согласование коммерческой съёмки.",
+      "retrieval_note": "official_full_search_representation; direct opening failed",
+      "assessment": "Не доказывает отсутствие разрешения у фотографа 2013 года; не используется для автоматического аннулирования CC."
+    },
+    {
+      "object": "Вилла Тугендхат — выбранные наружные виды",
+      "keys": [
+        "apartment",
+        "tugendhat-detail"
+      ],
+      "url": "https://www.vilatugendhat.cz/en/tour/zahrada-a-expozice/",
+      "historical_opening_url": "https://www.vilatugendhat.cz/zahrada-vily-od-1-dubna-pristupna-zdarma/",
+      "source_title": "Vila Tugendhat — Garden and exposition; free opening announcement",
+      "observed_rule": "Свободный доступ в сад объявлен с 01.04.2023; подтверждено посещение без гида и проход со стороны Лёв-Беер. Уличный кадр не зависит от допуска внутрь музея.",
+      "assessment": "Для садового кадра применение §33 обосновано, но не гарантировано определением статуса участка. Бесплатный вход не приравнен автоматически к неограниченному public place; для уличного вида основание прямее."
+    },
+    {
+      "object": "Вилла Тугендхат — исторические заменённые интерьеры",
+      "keys": [],
+      "former_keys": [
+        "apartment",
+        "tugendhat-detail"
+      ],
+      "url": "https://www.vilatugendhat.cz/wp-content/uploads/2022/01/Visitor_Regulations.pdf",
+      "source_title": "Villa Tugendhat Visitor Regulations, section VII, effective 2020-01-01",
+      "observed_rule": "Раздел VII правил 2020 года касается неперсональной съёмки и напоминает о правах на архитектуру/предметы.",
+      "assessment": "Не доказывает отсутствие индивидуального разрешения автора 2024 года и не является автоматическим договором с downstream. Два старых интерьера заменены из-за неустановленного основания воспроизведения внутреннего пространства."
+    }
+  ],
+  "legal_primary_sources": [
+    {
+      "id": "cc-by-2",
+      "title": "CC BY 2.0 legalcode",
+      "url": "https://creativecommons.org/licenses/by/2.0/legalcode",
+      "checked_on": "2026-12-14",
+      "supports": "Attribution, permitted commercial photograph reuse and scope limitations.",
+      "access_note": "direct_read"
+    },
+    {
+      "id": "cc-by-sa-2",
+      "title": "CC BY-SA 2.0 legalcode",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0/legalcode",
+      "checked_on": "2026-12-14",
+      "supports": "Attribution, ShareAlike, later same-elements versions for derivatives; collections are distinct.",
+      "access_note": "previous_review"
+    },
+    {
+      "id": "cc-by-sa-3",
+      "title": "CC BY-SA 3.0 legalcode",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/legalcode",
+      "checked_on": "2026-12-14",
+      "supports": "Attribution, ShareAlike and permitted later same-elements versions for adaptations.",
+      "access_note": "previous_review"
+    },
+    {
+      "id": "cc-by-sa-4",
+      "title": "CC BY-SA 4.0 legalcode",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en",
+      "checked_on": "2026-12-14",
+      "supports": "Attribution, ShareAlike, modification notice, licensor-rights scope and technical format changes.",
+      "access_note": "direct_read"
+    },
+    {
+      "id": "fi-copyright",
+      "title": "Finlex Copyright Act 404/1961 current text, sections 25 and 25a",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/1961/404",
+      "checked_on": "2026-12-14",
+      "supports": "Sections 25 and 25a: subordinate inclusion of qualifying artwork copies and depiction of buildings.",
+      "access_note": "official_full_search_representation; direct page renders JavaScript skeleton"
+    },
+    {
+      "id": "mairea-policy",
+      "title": "Villa Mairea Foundation: Researchers and media",
+      "url": "https://villamairea.fi/en/researchers-and-media/",
+      "checked_on": "2026-12-14",
+      "supports": "Current visitor photography policy; does not establish historical 2003 conditions.",
+      "access_note": "direct_read"
+    },
+    {
+      "id": "us-cfr-architecture",
+      "title": "37 CFR 202.11(d)(3)",
+      "url": "https://www.copyright.gov/title37/202/37cfr202-11.html",
+      "checked_on": "2026-12-14",
+      "supports": "37 CFR 202.11(d)(3): pre-December 1, 1990 constructed or published building designs.",
+      "access_note": "direct_read"
+    },
+    {
+      "id": "us-circular41",
+      "title": "U.S. Copyright Office Circular 41",
+      "url": "https://www.copyright.gov/circs/circ41.pdf",
+      "checked_on": "2026-12-14",
+      "supports": "Architectural category and separation from selection/placement of furniture, lighting and paint.",
+      "access_note": "direct_read"
+    },
+    {
+      "id": "us-useful",
+      "title": "U.S. Copyright Office: useful articles",
+      "url": "https://copyright.gov/register/va-useful.html",
+      "checked_on": "2026-12-14",
+      "supports": "Functional designs and separable artistic elements of useful articles are distinct.",
+      "access_note": "official_search_representation"
+    },
+    {
+      "id": "eames-history",
+      "title": "Charles & Ray Eames Foundation: history",
+      "url": "https://eamesfoundation.org/eames-house/history/",
+      "checked_on": "2026-12-14",
+      "supports": "Eames House completed in 1949.",
+      "access_note": "official_search_representation"
+    },
+    {
+      "id": "eames-policy",
+      "title": "Charles & Ray Eames Foundation: Visit",
+      "url": "https://eamesfoundation.org/eames-house/visit/",
+      "checked_on": "2026-12-14",
+      "supports": "Current visit photography policy; not proof of 2014 breach or automatic downstream obligation.",
+      "access_note": "official_full_search_representation; direct contact page omitted FAQ"
+    },
+    {
+      "id": "farnsworth-history",
+      "title": "National Trust: The Past, Present, and Future of Farnsworth House",
+      "url": "https://savingplaces.org/stories/the-past-present-future-of-farnsworth-house",
+      "checked_on": "2026-12-14",
+      "supports": "Farnsworth House completed in 1951.",
+      "access_note": "official_search_representation"
+    },
+    {
+      "id": "farnsworth-policy",
+      "title": "Edith Farnsworth House: Photography Policy",
+      "url": "https://edithfarnsworthhouse.org/photography/",
+      "checked_on": "2026-12-14",
+      "supports": "Current policy accepts terms upon property entry; historical 2013 agreements not obtained.",
+      "access_note": "official_full_search_representation; direct opening failed"
+    },
+    {
+      "id": "cz-copyright",
+      "title": "Czech Ministry of Culture Copyright Act, unofficial English translation amended 2025-07-01, section 33",
+      "url": "https://www.mk.gov.cz/doc/cms_library/czech-republics-copyright-act-no-121_2000-as-amended_last-no-218_2025unofficial-010725_corr160226-21322.pdf",
+      "checked_on": "2026-12-14",
+      "supports": "Section 33: works permanently in public places, photographs and subsequent uses; author/title/location credit where possible.",
+      "access_note": "direct_pdf_read"
+    },
+    {
+      "id": "tugendhat-regulations",
+      "title": "Villa Tugendhat Visitor Regulations, section VII, effective 2020-01-01",
+      "url": "https://www.vilatugendhat.cz/wp-content/uploads/2022/01/Visitor_Regulations.pdf",
+      "checked_on": "2026-12-14",
+      "supports": "Visitor regulations effective 2020: nonpersonal photography and underlying rights; no proof of absence of an individual permission.",
+      "access_note": "direct_pdf_read"
+    },
+    {
+      "id": "tugendhat-garden-opening",
+      "title": "Villa Tugendhat: garden free from 2023-04-01",
+      "url": "https://www.vilatugendhat.cz/zahrada-vily-od-1-dubna-pristupna-zdarma/",
+      "checked_on": "2026-12-14",
+      "supports": "Free garden access announced from 2023-04-01, before the selected 2023-08-11 photograph.",
+      "access_note": "direct_read"
+    },
+    {
+      "id": "tugendhat-garden-current",
+      "title": "Villa Tugendhat: Garden and exposition",
+      "url": "https://www.vilatugendhat.cz/en/tour/zahrada-a-expozice/",
+      "checked_on": "2026-12-14",
+      "supports": "Current unguided garden visit and access also from Villa Low-Beer.",
+      "access_note": "direct_read"
+    },
+    {
+      "id": "cz-public-space-guidance",
+      "title": "Czech General Financial Directorate public-space land tax guidance, effective 2025-12-01, pages 4-5",
+      "url": "https://financnisprava.gov.cz/assets/cs/prilohy/d-seznam-dani/29264-25_MP_pozemky_verejne_prostranstvi.pdf",
+      "checked_on": "2026-12-14",
+      "supports": "Actual accessibility and public use; night closure not necessarily decisive. Tax guidance, not a copyright ruling or plot-specific finding.",
+      "access_note": "direct_pdf_read; tax guidance, not copyright determination for this plot"
+    },
+    {
+      "id": "tugendhat-media",
+      "title": "Villa Tugendhat: Press release and Media",
+      "url": "https://www.vilatugendhat.cz/en/press-release-and-media/",
+      "checked_on": "2026-12-14",
+      "supports": "Free noncommercial media images do not constitute automatic commercial promotional/editing permission.",
+      "access_note": "direct_read"
+    }
+  ],
+  "important_limits": [
+    "CC фотографа, права на архитектуру/самостоятельные предметы и договор посетителя рассматриваются раздельно.",
+    "Решение по исходному набору: 6 retain и 2 replace; текущий набор содержит 6 сохранённых кадров и 2 выбранные наружные замены.",
+    "Современные музейные правила не переносятся автоматически на съёмку 2003/2013/2014 годов; не установлена автоматическая обязанность каждого последующего пользователя.",
+    "Для садового фасада §33 — вывод по первичным сведениям о доступе; специальное определение статуса участка не получено. Уличный ракурс имеет более прямое основание.",
+    "Права на каждую второстепенную вещь в сохранённых интерьерных кадрах отдельно не инвентаризированы; всемирная очистка всех прав не заявляется.",
+    "Запросы правообладателям не отправлялись, платные разрешения не приобретались. Предоставить итоговый отчёт и отдельно получить подтверждение публичного размещения."
+  ],
+  "local_evidence": [
+    "photo-verification.json",
+    "../assets/images/registry.json",
+    "../assets/images/manifest.json",
+    "RIGHTS-REVIEW.md"
+  ],
+  "base_commit": "371e25a",
+  "historical_replacements": [
+    {
+      "key": "apartment",
+      "former_title": "Innenaufnahmen aus der Villa Tugendhat (03).jpg",
+      "former_author": "JensKunstfreund",
+      "former_license": "CC BY-SA 4.0",
+      "former_source_url": "https://commons.wikimedia.org/wiki/File:Innenaufnahmen_aus_der_Villa_Tugendhat_%2803%29.jpg",
+      "former_sha1": "336e060d8d1b0e9776038337f314f12db98ef031",
+      "former_photo_license_verified": true,
+      "former_image_recommendation": "replace",
+      "reason": "Не получено достаточно определённое основание применить §33 к этому музейному интерьеру; отдельное разрешение на воспроизведение охраняемого пространства не найдено.",
+      "not_current_registry_entry": true,
+      "replaced_by_title": "Brno-vila-Tugendhat-ze-zahrady2023.jpg",
+      "replaced_by_source_url": "https://commons.wikimedia.org/wiki/File:Brno-vila-Tugendhat-ze-zahrady2023.jpg"
+    },
+    {
+      "key": "tugendhat-detail",
+      "former_title": "Innenaufnahmen aus der Villa Tugendhat (09).jpg",
+      "former_author": "JensKunstfreund",
+      "former_license": "CC BY-SA 4.0",
+      "former_source_url": "https://commons.wikimedia.org/wiki/File:Innenaufnahmen_aus_der_Villa_Tugendhat_%2809%29.jpg",
+      "former_sha1": "3e7030e46c5a6b53931aaa8f25f67d25c9c5f31e",
+      "former_photo_license_verified": true,
+      "former_image_recommendation": "replace",
+      "reason": "Для конкретного внутреннего пространства основание §33 или отдельное разрешение не установлено.",
+      "not_current_registry_entry": true,
+      "replaced_by_title": "Brno, Černá Pole, Černopolní, vila Tugendhat (02).jpg",
+      "replaced_by_source_url": "https://commons.wikimedia.org/wiki/File:Brno,_%C4%8Cern%C3%A1_Pole,_%C4%8Cernopoln%C3%AD,_vila_Tugendhat_(02).jpg"
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "figma_source": "https://www.figma.com/design/Xg6zpa1tvmS3IM5xNaircs",
+  "candidate": "KONTUR-refined-candidate.fig",
+  "candidate_sha256": "805a6f749c0a05398d4245344c738c763f9375371d8b4398938838d5b54e6159",
+  "screens": [
+    {
+      "name": "КОНТУР / Главная / 1440",
+      "id": "1:19",
+      "width": 1440.0,
+      "height": 2120.0,
+      "file": "renders-refined/kontur/screens/1-19.png",
+      "route": "index.html"
+    },
+    {
+      "name": "КОНТУР / Проекты / 1440",
+      "id": "1:63",
+      "width": 1440.0,
+      "height": 1881.0,
+      "file": "renders-refined/kontur/screens/1-63.png",
+      "route": "projects.html"
+    },
+    {
+      "name": "КОНТУР / Вилла Майреа / 1440",
+      "id": "1:105",
+      "width": 1440.0,
+      "height": 2641.0,
+      "file": "renders-refined/kontur/screens/1-105.png",
+      "route": "mairea.html"
+    },
+    {
+      "name": "КОНТУР / Услуги / 1440",
+      "id": "1:144",
+      "width": 1440.0,
+      "height": 1275.0,
+      "file": "renders-refined/kontur/screens/1-144.png",
+      "route": "services.html"
+    },
+    {
+      "name": "КОНТУР / О студии / 1440",
+      "id": "1:180",
+      "width": 1440.0,
+      "height": 1032.0,
+      "file": "renders-refined/kontur/screens/1-180.png",
+      "route": "studio.html"
+    },
+    {
+      "name": "КОНТУР / Контакты / 1440",
+      "id": "1:203",
+      "width": 1440.0,
+      "height": 1192.0,
+      "file": "renders-refined/kontur/screens/1-203.png",
+      "route": "contacts.html"
+    },
+    {
+      "name": "КОНТУР / Заявка — демо / 1440",
+      "id": "1:235",
+      "width": 1440.0,
+      "height": 750.0,
+      "file": "renders-refined/kontur/screens/1-235.png",
+      "route": "success.html"
+    },
+    {
+      "name": "КОНТУР / Главная / 768",
+      "id": "1:253",
+      "width": 768.0,
+      "height": 2166.6666666666665,
+      "file": "renders-refined/kontur/screens/1-253.png",
+      "route": "index.html"
+    },
+    {
+      "name": "КОНТУР / Проекты / 768",
+      "id": "1:297",
+      "width": 768.0,
+      "height": 1572.3333333333333,
+      "file": "renders-refined/kontur/screens/1-297.png",
+      "route": "projects.html"
+    },
+    {
+      "name": "КОНТУР / Вилла Майреа / 768",
+      "id": "1:339",
+      "width": 768.0,
+      "height": 2255.0,
+      "file": "renders-refined/kontur/screens/1-339.png",
+      "route": "mairea.html"
+    },
+    {
+      "name": "КОНТУР / Услуги / 768",
+      "id": "1:378",
+      "width": 768.0,
+      "height": 1236.0,
+      "file": "renders-refined/kontur/screens/1-378.png",
+      "route": "services.html"
+    },
+    {
+      "name": "КОНТУР / О студии / 768",
+      "id": "1:414",
+      "width": 768.0,
+      "height": 970.0,
+      "file": "renders-refined/kontur/screens/1-414.png",
+      "route": "studio.html"
+    },
+    {
+      "name": "КОНТУР / Контакты / 768",
+      "id": "1:437",
+      "width": 768.0,
+      "height": 1130.0,
+      "file": "renders-refined/kontur/screens/1-437.png",
+      "route": "contacts.html"
+    },
+    {
+      "name": "КОНТУР / Заявка — демо / 768",
+      "id": "1:469",
+      "width": 768.0,
+      "height": 688.0,
+      "file": "renders-refined/kontur/screens/1-469.png",
+      "route": "success.html"
+    },
+    {
+      "name": "КОНТУР / Главная / 390",
+      "id": "1:487",
+      "width": 390.0,
+      "height": 2323.0,
+      "file": "renders-refined/kontur/screens/1-487.png",
+      "route": "index.html"
+    },
+    {
+      "name": "КОНТУР / Проекты / 390",
+      "id": "1:531",
+      "width": 390.0,
+      "height": 2178.0,
+      "file": "renders-refined/kontur/screens/1-531.png",
+      "route": "projects.html"
+    },
+    {
+      "name": "КОНТУР / Вилла Майреа / 390",
+      "id": "1:575",
+      "width": 390.0,
+      "height": 2045.666666666667,
+      "file": "renders-refined/kontur/screens/1-575.png",
+      "route": "mairea.html"
+    },
+    {
+      "name": "КОНТУР / Услуги / 390",
+      "id": "1:614",
+      "width": 390.0,
+      "height": 1147.0,
+      "file": "renders-refined/kontur/screens/1-614.png",
+      "route": "services.html"
+    },
+    {
+      "name": "КОНТУР / О студии / 390",
+      "id": "1:650",
+      "width": 390.0,
+      "height": 899.0,
+      "file": "renders-refined/kontur/screens/1-650.png",
+      "route": "studio.html"
+    },
+    {
+      "name": "КОНТУР / Контакты / 390",
+      "id": "1:673",
+      "width": 390.0,
+      "height": 1062.0,
+      "file": "renders-refined/kontur/screens/1-673.png",
+      "route": "contacts.html"
+    },
+    {
+      "name": "КОНТУР / Заявка — демо / 390",
+      "id": "1:705",
+      "width": 390.0,
+      "height": 620.0,
+      "file": "renders-refined/kontur/screens/1-705.png",
+      "route": "success.html"
+    },
+    {
+      "name": "КОНТУР / Дом Имзов / 1440",
+      "id": "4:36",
+      "width": 1440.0,
+      "height": 2541.0,
+      "file": "renders-refined/kontur/screens/4-36.png",
+      "route": "eames.html"
+    },
+    {
+      "name": "КОНТУР / Дом Фарнсуорт / 1440",
+      "id": "4:75",
+      "width": 1440.0,
+      "height": 2541.0,
+      "file": "renders-refined/kontur/screens/4-75.png",
+      "route": "farnsworth.html"
+    },
+    {
+      "name": "КОНТУР / Вилла Тугендхат / 1440",
+      "id": "4:114",
+      "width": 1440.0,
+      "height": 2518.0,
+      "file": "renders-refined/kontur/screens/4-114.png",
+      "route": "tugendhat.html"
+    },
+    {
+      "name": "КОНТУР / Проекты — Дома / 1440",
+      "id": "4:153",
+      "width": 1440.0,
+      "height": 1327.0,
+      "file": "renders-refined/kontur/screens/4-153.png",
+      "route": "projects.html?category=houses"
+    },
+    {
+      "name": "КОНТУР / Проекты — Интерьеры / 1440",
+      "id": "4:195",
+      "width": 1440.0,
+      "height": 1327.0,
+      "file": "renders-refined/kontur/screens/4-195.png",
+      "route": "projects.html?category=interiors"
+    },
+    {
+      "name": "КОНТУР / Дом Имзов / 768",
+      "id": "4:256",
+      "width": 768.0,
+      "height": 2197.0,
+      "file": "renders-refined/kontur/screens/4-256.png",
+      "route": "eames.html"
+    },
+    {
+      "name": "КОНТУР / Дом Фарнсуорт / 768",
+      "id": "4:295",
+      "width": 768.0,
+      "height": 2175.0,
+      "file": "renders-refined/kontur/screens/4-295.png",
+      "route": "farnsworth.html"
+    },
+    {
+      "name": "КОНТУР / Вилла Тугендхат / 768",
+      "id": "4:334",
+      "width": 768.0,
+      "height": 2174.0,
+      "file": "renders-refined/kontur/screens/4-334.png",
+      "route": "tugendhat.html"
+    },
+    {
+      "name": "КОНТУР / Проекты — Дома / 768",
+      "id": "4:373",
+      "width": 768.0,
+      "height": 1149.6666666666665,
+      "file": "renders-refined/kontur/screens/4-373.png",
+      "route": "projects.html?category=houses"
+    },
+    {
+      "name": "КОНТУР / Проекты — Интерьеры / 768",
+      "id": "4:415",
+      "width": 768.0,
+      "height": 1149.6666666666665,
+      "file": "renders-refined/kontur/screens/4-415.png",
+      "route": "projects.html?category=interiors"
+    },
+    {
+      "name": "КОНТУР / Дом Имзов / 390",
+      "id": "4:476",
+      "width": 390.0,
+      "height": 1866.0,
+      "file": "renders-refined/kontur/screens/4-476.png",
+      "route": "eames.html"
+    },
+    {
+      "name": "КОНТУР / Дом Фарнсуорт / 390",
+      "id": "4:515",
+      "width": 390.0,
+      "height": 1884.0,
+      "file": "renders-refined/kontur/screens/4-515.png",
+      "route": "farnsworth.html"
+    },
+    {
+      "name": "КОНТУР / Вилла Тугендхат / 390",
+      "id": "4:554",
+      "width": 390.0,
+      "height": 1838.0,
+      "file": "renders-refined/kontur/screens/4-554.png",
+      "route": "tugendhat.html"
+    },
+    {
+      "name": "КОНТУР / Проекты — Дома / 390",
+      "id": "4:593",
+      "width": 390.0,
+      "height": 1414.0,
+      "file": "renders-refined/kontur/screens/4-593.png",
+      "route": "projects.html?category=houses"
+    },
+    {
+      "name": "КОНТУР / Проекты — Интерьеры / 390",
+      "id": "4:637",
+      "width": 390.0,
+      "height": 1414.0,
+      "file": "renders-refined/kontur/screens/4-637.png",
+      "route": "projects.html?category=interiors"
+    },
+    {
+      "name": "КОНТУР / Меню / 390",
+      "id": "4:687",
+      "width": 390.0,
+      "height": 725.0,
+      "file": "renders-refined/kontur/screens/4-687.png",
+      "route": "index.html [mobile menu open]"
+    },
+    {
+      "name": "КОНТУР / Заявка — ошибки / 1440",
+      "id": "8:45",
+      "width": 1440.0,
+      "height": 1298.0,
+      "file": "renders-refined/kontur/screens/8-45.png",
+      "route": "contacts.html [empty form submitted]"
+    },
+    {
+      "name": "КОНТУР / Заявка — пример / 1440",
+      "id": "8:77",
+      "width": 1440.0,
+      "height": 1167.0,
+      "file": "renders-refined/kontur/screens/8-77.png",
+      "route": "contacts.html [fill example]"
+    },
+    {
+      "name": "КОНТУР / Заявка — ошибки / 768",
+      "id": "8:123",
+      "width": 768.0,
+      "height": 1236.0,
+      "file": "renders-refined/kontur/screens/8-123.png",
+      "route": "contacts.html [empty form submitted]"
+    },
+    {
+      "name": "КОНТУР / Заявка — пример / 768",
+      "id": "8:155",
+      "width": 768.0,
+      "height": 1105.0,
+      "file": "renders-refined/kontur/screens/8-155.png",
+      "route": "contacts.html [fill example]"
+    },
+    {
+      "name": "КОНТУР / Заявка — ошибки / 390",
+      "id": "8:201",
+      "width": 390.0,
+      "height": 1168.0,
+      "file": "renders-refined/kontur/screens/8-201.png",
+      "route": "contacts.html [empty form submitted]"
+    },
+    {
+      "name": "КОНТУР / Заявка — пример / 390",
+      "id": "8:233",
+      "width": 390.0,
+      "height": 1037.0,
+      "file": "renders-refined/kontur/screens/8-233.png",
+      "route": "contacts.html [fill example]"
+    }
+  ],
+  "release_update": {
+    "base_commit": "371e25a90c64521d168d17bf2b1bd9b196a13ca7",
+    "date": "2026-12-14",
+    "scope": "Two Tugendhat photograph fills and associated factual captions. Existing frame geometry and design concept retained.",
+    "photographs": {
+      "apartment": "Brno-vila-Tugendhat-ze-zahrady2023.jpg — Ben Skála — CC BY-SA 4.0",
+      "tugendhat-detail": "Brno, Černá Pole, Černopolní, vila Tugendhat (02).jpg — Harold — CC BY-SA 3.0"
+    },
+    "original_candidate_modified": false,
+    "cloud_file_updated": false,
+    "cloud_access": "unavailable to the selected connected account",
+    "local_update_materials": "Separate KONTUR-FIGMA-UPDATE package: original photos, node map, local native-API plugin; Figma execution not verified."
+  }
+}

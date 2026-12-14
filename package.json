@@ -1,0 +1,29 @@
+{
+  "name": "kontur-architecture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Responsive static portfolio website for the fictional KONTUR architecture studio.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs --dir . --port 4173",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "preview": "node scripts/serve.mjs --dir _site --port 4173",
+    "test": "playwright test",
+    "test:root": "playwright test --project=chromium-root",
+    "test:subpath": "playwright test --project=chromium-subpath",
+    "test:cross": "playwright test --config playwright.cross.config.mjs",
+    "test:ui": "playwright test --ui",
+    "verify": "npm run check && npm run build && npm test",
+    "render": "node scripts/render-pages.mjs",
+    "prebuild": "npm run render"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "sharp": "0.35.6"
+  }
+}

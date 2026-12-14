@@ -1,0 +1,53 @@
+{
+  "source": "KONTUR-refined-candidate.fig: measured frame dimensions from the supplied local candidate, not values generated from website CSS",
+  "viewports": [
+    {
+      "width": 1440,
+      "gutter": 80,
+      "top": 40,
+      "sectionGap": 48,
+      "hero": [749, 510],
+      "featured": [624, 320],
+      "catalog": [624, 350],
+      "project": [1280, 620],
+      "details": {
+        "mairea": { "size": [480, 640], "nodes": ["1:118", "1:136"] },
+        "eames": { "size": [720, 540], "nodes": ["4:49", "4:67"] },
+        "farnsworth": { "size": [810, 540], "nodes": ["4:88", "4:106"] },
+        "tugendhat": { "size": [720, 540], "nodes": ["4:127", "4:145"] }
+      }
+    },
+    {
+      "width": 768,
+      "gutter": 40,
+      "top": 40,
+      "sectionGap": 48,
+      "hero": [688, 370],
+      "featured": [328, 218.666667],
+      "catalog": [328, 218.666667],
+      "project": [688, 440],
+      "details": {
+        "mairea": { "size": [360, 480], "nodes": ["1:352", "1:370"] },
+        "eames": { "size": [688, 400], "nodes": ["4:269", "4:287"] },
+        "farnsworth": { "size": [688, 400], "nodes": ["4:308", "4:326"] },
+        "tugendhat": { "size": [688, 400], "nodes": ["4:347", "4:365"] }
+      }
+    },
+    {
+      "width": 390,
+      "gutter": 20,
+      "top": 24,
+      "sectionGap": 32,
+      "hero": [350, 270],
+      "featured": [350, 235],
+      "catalog": [350, 230],
+      "project": [350, 280],
+      "details": {
+        "mairea": { "size": [350, 466.666667], "nodes": ["1:584", "1:602"] },
+        "eames": { "size": [350, 250], "nodes": ["4:485", "4:503"] },
+        "farnsworth": { "size": [350, 250], "nodes": ["4:524", "4:542"] },
+        "tugendhat": { "size": [350, 250], "nodes": ["4:563", "4:581"] }
+      }
+    }
+  ]
+}

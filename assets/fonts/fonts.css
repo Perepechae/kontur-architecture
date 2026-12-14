@@ -1,0 +1,17 @@
+/* Local fonts: SIL Open Font License 1.1. See provenance.json and OFL-*.txt. */
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("./manrope-variable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url("./cormorant-garamond-variable.woff2") format("woff2");
+}
+

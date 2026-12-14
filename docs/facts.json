@@ -1,0 +1,129 @@
+{
+  "project": "KONTUR",
+  "verified_on": "2026-12-14",
+  "scope": "Primary-source facts for a demonstration website. These are existing buildings, not commissions by the fictional KONTUR studio.",
+  "recommended_global_disclosure_ru": "Архитектурная подборка. В этом демонстрационном проекте представлены реальные здания известных архитекторов. Они не являются работами студии КОНТУР.",
+  "buildings": [
+    {
+      "slug": "villa-mairea",
+      "title_ru": "Вилла Майреа",
+      "original_title": "Villa Mairea",
+      "architects_ru": "Айно и Алвар Аалто",
+      "interior_authorship_ru": "Айно Аалто — интерьеры и мебель",
+      "location_ru": "Ноормаркку, Пори, Финляндия",
+      "completion_year": 1939,
+      "design_period": "1937–1939",
+      "date_note_ru": "В основном поле указывать год завершения 1939. Фонд Алвара Аалто указывает Designed in 1937–39, а в описании 1938–1939; сайт виллы подтверждает завершение в августе 1939.",
+      "original_use_ru": "Частный дом Майре и Гарри Гулликсен",
+      "short_description_ru": "Дом Майре и Гарри Гулликсен в Ноормаркку соединяет ясную геометрию модернизма с природными материалами и ручной работой. Айно и Алвар Аалто выстроили тесную связь помещений с садом, а дерево, камень и разнообразные фактуры сделали пространство тёплым и жилым. Интерьеры и мебель разрабатывала Айно Аалто.",
+      "display_category_from_design_ru": "Дома",
+      "sources": [
+        {
+          "url": "https://villamairea.fi/en/villa-mairea/",
+          "supports": "Joint authorship; original residents/use; interior and furniture authorship; material character"
+        },
+        {
+          "url": "https://villamairea.fi/",
+          "supports": "August 1939 completion and Noormarkku"
+        },
+        {
+          "url": "https://www.alvaraalto.fi/en/architecture/villa-mairea/",
+          "supports": "Design period; location; materials; relationship with garden"
+        },
+        {
+          "url": "https://www.finnisharchitecture.fi/projects/villa-mairea",
+          "supports": "Noormarkku is now part of Pori"
+        }
+      ]
+    },
+    {
+      "slug": "eames-house",
+      "title_ru": "Дом Имзов",
+      "original_title": "Eames House / Case Study House No. 8",
+      "architects_ru": "Чарльз и Рэй Имз",
+      "location_ru": "Пасифик-Палисейдс, Лос-Анджелес, США",
+      "completion_year": 1949,
+      "design_period": "1945–1949",
+      "date_note_ru": "Первый нереализованный Bridge House разрабатывался с Ээро Саариненом. Построенный вариант переработан Чарльзом и Рэй. Строительство началось в марте 1949, заселение — 24 декабря 1949.",
+      "original_use_ru": "Собственный дом и студия Чарльза и Рэй Имз",
+      "short_description_ru": "Чарльз и Рэй Имз спроектировали собственный дом и студию в рамках программы Case Study Houses. Стальной каркас, готовые промышленные элементы и цветные панели образуют лёгкую конструкцию, расположенную вдоль склона. При переработке проекта авторы сохранили луг и эвкалипты, сделав окружающий ландшафт частью повседневной жизни.",
+      "display_category_from_design_ru": "Интерьеры",
+      "category_note_ru": "Категория характеризует интерьерную подборку, а не назначение здания и не заказ КОНТУРа. Второе фото показывает экстерьер.",
+      "sources": [
+        {
+          "url": "https://eamesfoundation.org/eames-house/history/",
+          "supports": "Joint authorship; Case Study House 8; site; 1945 original project; Saarinen's role; 1949 construction and use; design and material description"
+        }
+      ]
+    },
+    {
+      "slug": "farnsworth-house",
+      "title_ru": "Дом Фарнсуорт",
+      "original_title": "Edith Farnsworth House",
+      "architects_ru": "Людвиг Мис ван дер Роэ",
+      "location_ru": "Плейно, Иллинойс, США",
+      "completion_year": 1951,
+      "design_period": "1945–1951",
+      "construction_period": "1949–1951",
+      "original_use_ru": "Загородный дом для отдыха доктора Эдит Фарнсуорт",
+      "short_description_ru": "Загородный дом Эдит Фарнсуорт расположен у реки Фокс в Иллинойсе. Мис ван дер Роэ поднял жилую платформу над землёй и окружил её стеклянными стенами, открыв интерьер окружающему пейзажу. Белый стальной каркас и горизонтальные плоскости террасы, пола и крыши определяют композицию здания.",
+      "display_category_from_design_ru": "Дома",
+      "qa_fix_ru": "Ошибочная подпись «Объект / год: 130 м²» исправлена: «Площадь дома: ≈147 м²». National Trust указывает 1 586 ft² (147,34422144 м²); 1951 год сохранён во вводном тексте и title. В первой реализации вместо площади временно показывался год, во второй найдена подтверждённая площадь.",
+      "sources": [
+        {
+          "url": "https://edithfarnsworthhouse.org/history-farnsworth-house/",
+          "supports": "Architect; original use; 1945 conception; 1951 completion; Fox River; building structure and material character"
+        },
+        {
+          "url": "https://www.docomomo-us.org/register/farnsworth-house",
+          "supports": "Construction September 1949 to October 1951; location; original brief"
+        },
+        {
+          "url": "https://savingplaces.org/stories/the-past-present-future-of-farnsworth-house",
+          "supports": "National Trust: house completed in 1951; 1,586 square feet. Conversion: 1586 × 0.09290304 = 147.34422144 m²."
+        }
+      ],
+      "area": {
+        "source_square_feet": 1586,
+        "conversion_square_metres": 147.34422144,
+        "display_ru": "≈147 м²",
+        "scope_ru": "Площадь дома по National Trust; не площадь участка."
+      }
+    },
+    {
+      "slug": "villa-tugendhat",
+      "title_ru": "Вилла Тугендхат",
+      "original_title": "Villa Tugendhat / Vila Tugendhat",
+      "architects_ru": "Людвиг Мис ван дер Роэ",
+      "interior_authorship_ru": "Людвиг Мис ван дер Роэ при участии Лилли Райх и Сергиуса Рюгенберга",
+      "location_ru": "Брно, Чехия",
+      "historical_country_ru": "Чехословакия на момент строительства",
+      "completion_year": 1930,
+      "design_period": "1928–1930",
+      "construction_period": "1929–1930",
+      "date_note_ru": "Строительство здания завершено в августе 1930; разрешение на использование после завершения интерьеров — 1 декабря 1930.",
+      "original_use_ru": "Семейный дом Греты и Фрица Тугендхат",
+      "short_description_ru": "Семейный дом Греты и Фрица Тугендхат построен на склоне в Брно. Стальной каркас позволил свободно организовать основное жилое пространство, связав его большими окнами с садом. Оникс, травертин, редкие породы дерева и тщательно выбранный текстиль формируют интерьер, над которым вместе с Мисом работали Лилли Райх и Сергиус Рюгенберг.",
+      "display_category_from_design_ru": "Интерьеры",
+      "category_note_ru": "Раздел «Интерьеры» сохранён как тематическая подборка о жилом пространстве; подпись «Дом и интерьер». После повторной проверки прав два интерьерных кадра заменены на садовый фасад (Ben Skála) и уличный фасад (Harold). Подписи прямо называют наружные виды; фотографии не заявляются изображениями интерьера.",
+      "sources": [
+        {
+          "url": "https://www.vilatugendhat.cz/en/about-the-house/",
+          "supports": "Architect; original use; Brno; 1929–1930 construction"
+        },
+        {
+          "url": "https://www.vilatugendhat.cz/en/about-the-house/dum/",
+          "supports": "Lilly Reich and Sergius Ruegenberg; interior materials; winter garden"
+        },
+        {
+          "url": "https://archiv.tugendhat.eu/en/completion-of-the-structure.html",
+          "supports": "August 1930 completion; 1 December 1930 use permit"
+        },
+        {
+          "url": "https://artsandculture.google.com/story/xAWRNMN3VNwIoQ",
+          "supports": "Museum-authored account: 1928 commissioning; 1929–1930 construction"
+        }
+      ]
+    }
+  ]
+}

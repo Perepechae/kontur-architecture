@@ -1,0 +1,1541 @@
+{
+  "schemaVersion": 1,
+  "project": "KONTUR",
+  "sourceCollection": "Six supplied KONTUR Figma photographs and two verified licensed Commons exterior replacements",
+  "encoder": {
+    "sharp": "0.35.6",
+    "vips": "8.18.8",
+    "avif": "1.23.7"
+  },
+  "encoding": {
+    "avif": {
+      "quality": 63,
+      "effort": 5,
+      "chromaSubsampling": "4:4:4"
+    },
+    "webp": {
+      "quality": 85,
+      "effort": 5,
+      "smartSubsample": true
+    },
+    "jpg": {
+      "quality": 88,
+      "progressive": true,
+      "mozjpeg": true,
+      "chromaSubsampling": "4:4:4"
+    }
+  },
+  "encodingOverrides": {
+    "pines": {
+      "avif": {
+        "quality": 75
+      }
+    },
+    "interior": {
+      "avif": {
+        "quality": 75
+      }
+    },
+    "field": {
+      "avif": {
+        "quality": 75
+      }
+    },
+    "apartment": {
+      "avif": {
+        "quality": 75
+      }
+    },
+    "tugendhat-detail": {
+      "avif": {
+        "quality": 75
+      }
+    }
+  },
+  "sourceFilesIncluded": false,
+  "note": "Source hashes identify the exact verified inputs. Original six handoff copies and two new Commons originals are distinguished per image; a handoff copy need not be byte-identical to its upstream original.",
+  "images": [
+    {
+      "key": "pines",
+      "description": "Вилла Майреа / фасад",
+      "source": {
+        "kind": "provided-figma-embedded-copy",
+        "file": "pines.jpg",
+        "width": 3099,
+        "height": 1613,
+        "orientation": 1,
+        "orientedWidth": 3099,
+        "orientedHeight": 1613,
+        "bytes": 5426012,
+        "sha1": "fb113127a60a0beda42c99b7e011d5c2f9749a2b",
+        "sha256": "730e8f6e63d94d131618a51b3a98fd372853042ab5f850d45550cbe80d158335",
+        "verifiedInputSha1": "fb113127a60a0beda42c99b7e011d5c2f9749a2b",
+        "matchesVerifiedInputSha1": true,
+        "suppliedRegistrySha1": "fb113127a60a0beda42c99b7e011d5c2f9749a2b",
+        "matchesSuppliedEmbeddedSha1": true,
+        "knownUpstreamSha1": "fb113127a60a0beda42c99b7e011d5c2f9749a2b",
+        "matchesKnownUpstreamSha1": true
+      },
+      "attribution": {
+        "author": "Ninara",
+        "title": "Villa Mairea, 3.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_Mairea%2C_3.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "registryReference": "registry.json#pines"
+      },
+      "changes": [
+        "EXIF orientation normalized, where present; original aspect ratio retained.",
+        "Resized without upscaling using Lanczos3 and converted to sRGB.",
+        "Re-encoded as AVIF, WebP and progressive JPEG; no baked-in crop, retouching or generated content.",
+        "EXIF and other embedded metadata removed; authorship and licensing retained in registry.json and the credits page.",
+        "Responsive image variants retain the same Creative Commons license as the source, including ShareAlike where applicable."
+      ],
+      "variants": [
+        {
+          "file": "pines-480.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 250,
+          "bytes": 38406,
+          "sha256": "945dbf273ff2715a99cc87c9d02cfbc98fac95e011af3825e07526019e0dff0d",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-480.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 250,
+          "bytes": 42680,
+          "sha256": "1f0208483704482499eb2cda12d201e73007dbf4515ce1e83c290e7e953a018d",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-480.jpg",
+          "format": "jpg",
+          "width": 480,
+          "height": 250,
+          "bytes": 59400,
+          "sha256": "8d8b7580cf13c9cabf74d5b596bd487db4b3e71b6a8599274d9b604d902ad6c7",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-800.avif",
+          "format": "avif",
+          "width": 800,
+          "height": 416,
+          "bytes": 102746,
+          "sha256": "8a6e2450fa252c56f7e7ae791e4893df249f81ac95d43f900cfedda71778fd21",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-800.webp",
+          "format": "webp",
+          "width": 800,
+          "height": 416,
+          "bytes": 115482,
+          "sha256": "f01000638e0531fe3ab4a250562a199256b7bac8c37ba0c36fbb81f92b4aa8bb",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-800.jpg",
+          "format": "jpg",
+          "width": 800,
+          "height": 416,
+          "bytes": 157791,
+          "sha256": "a2bdaec6052a1c03e4b71c8cb44d8ed05938154fbfc28005e7f4987186525d2f",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-1280.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 666,
+          "bytes": 267295,
+          "sha256": "227374030247b34b981896fc5eadcff4a311481286a9c4214bdb3c5a1728e906",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-1280.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 666,
+          "bytes": 298834,
+          "sha256": "f71a90205f5a3ab1b9d41214a2aa0a27af484ca6388dcd0d07014610d4e5b574",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-1280.jpg",
+          "format": "jpg",
+          "width": 1280,
+          "height": 666,
+          "bytes": 407764,
+          "sha256": "003d5d68121f666c75c06fb77c3483a0565c155fba433b4073d9957a3cd48011",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-1920.avif",
+          "format": "avif",
+          "width": 1920,
+          "height": 999,
+          "bytes": 568168,
+          "sha256": "993cb6cfc0bb617d6e6dace27bd47252928f00b9875f1a9a2b3b95d81e4c5417",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-1920.webp",
+          "format": "webp",
+          "width": 1920,
+          "height": 999,
+          "bytes": 659176,
+          "sha256": "7e57ce29b2ef247760ab76a5e37b80a5a09693c821fe1e93d2eab8f6666ade43",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-1920.jpg",
+          "format": "jpg",
+          "width": 1920,
+          "height": 999,
+          "bytes": 883252,
+          "sha256": "faeb24cc35a5b8339a0a7b64dcfea8dfb4b2ba2556f5b12c3dc4dc3cced9de05",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-2560.avif",
+          "format": "avif",
+          "width": 2560,
+          "height": 1332,
+          "bytes": 924535,
+          "sha256": "435d404f19bf4b525d85984e65a3501fd20a0df200efa304ef2fe7143f0c2d41",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-2560.webp",
+          "format": "webp",
+          "width": 2560,
+          "height": 1332,
+          "bytes": 1071014,
+          "sha256": "ad5ab0b9019be04c36b19180570fc4b88b9bd02fde68fd4ede29c3a8db2bf374",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "pines-2560.jpg",
+          "format": "jpg",
+          "width": 2560,
+          "height": 1332,
+          "bytes": 1489475,
+          "sha256": "3b1f69ab4473376e670ecaf637852e685486e9dfdba37934efd5ea8cb3d760fa",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      ]
+    },
+    {
+      "key": "pines-interior",
+      "description": "Вилла Майреа / интерьер",
+      "source": {
+        "kind": "provided-figma-embedded-copy",
+        "file": "pines-interior.jpg",
+        "width": 1920,
+        "height": 2560,
+        "orientation": 1,
+        "orientedWidth": 1920,
+        "orientedHeight": 2560,
+        "bytes": 2422350,
+        "sha1": "8641c18dff8d04a3970a5c8c9d616154fcb565bc",
+        "sha256": "bc0c2a651b6a6c1af95375a161aa55008439555f58ed6b347d3aeb78c4c24a59",
+        "verifiedInputSha1": "8641c18dff8d04a3970a5c8c9d616154fcb565bc",
+        "matchesVerifiedInputSha1": true,
+        "suppliedRegistrySha1": "8641c18dff8d04a3970a5c8c9d616154fcb565bc",
+        "matchesSuppliedEmbeddedSha1": true,
+        "knownUpstreamSha1": "8641c18dff8d04a3970a5c8c9d616154fcb565bc",
+        "matchesKnownUpstreamSha1": true
+      },
+      "attribution": {
+        "author": "Frans Drewniak",
+        "title": "Villa Mairea interior.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_Mairea_interior.jpg",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "registryReference": "registry.json#pines-interior"
+      },
+      "changes": [
+        "EXIF orientation normalized, where present; original aspect ratio retained.",
+        "Resized without upscaling using Lanczos3 and converted to sRGB.",
+        "Re-encoded as AVIF, WebP and progressive JPEG; no baked-in crop, retouching or generated content.",
+        "EXIF and other embedded metadata removed; authorship and licensing retained in registry.json and the credits page.",
+        "Responsive image variants retain the same Creative Commons license as the source, including ShareAlike where applicable."
+      ],
+      "variants": [
+        {
+          "file": "pines-interior-480.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 640,
+          "bytes": 22009,
+          "sha256": "d585ba8e9b4202c03e98c7b7e2475091178fc5375a29d8175ee3542f8a054022",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-480.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 36158,
+          "sha256": "c5bd402433de29dc29f46f91abed85061f7fdcf4b22601722c3307707285af17",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-480.jpg",
+          "format": "jpg",
+          "width": 480,
+          "height": 640,
+          "bytes": 63130,
+          "sha256": "7874c39413718be261d64b2529c5e40dda0cc8ef27c3290dc8d1b0e87f56849a",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-800.avif",
+          "format": "avif",
+          "width": 800,
+          "height": 1067,
+          "bytes": 59097,
+          "sha256": "1422487dc7fb19d8d689b01468c4bed9c21f9b19253f3bc44989011f1e9ad7cf",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-800.webp",
+          "format": "webp",
+          "width": 800,
+          "height": 1067,
+          "bytes": 108380,
+          "sha256": "a4bb7fd6cb78568f8e380cb911e25fd3062937728cb4bee378e375a14f029f93",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-800.jpg",
+          "format": "jpg",
+          "width": 800,
+          "height": 1067,
+          "bytes": 185799,
+          "sha256": "ea8ccf9576e1de06368de3aefcd6d4e0bd6ec4d22ba49c899b3fa626ec81328d",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-1280.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 1707,
+          "bytes": 155454,
+          "sha256": "044f19ce2a82f90ce80f2d8489339d9adc75f441e989d05f5f5537098fb1a51c",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-1280.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 1707,
+          "bytes": 246102,
+          "sha256": "a9a98d9af9b9bcd9e59dc2f555f9410f5bd68474052c45d95e6a378039e18358",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-1280.jpg",
+          "format": "jpg",
+          "width": 1280,
+          "height": 1707,
+          "bytes": 453322,
+          "sha256": "17e83d448e25559e4ee9cab2b6c13586aa1930070c6a618091dd4932427b7e85",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-1920.avif",
+          "format": "avif",
+          "width": 1920,
+          "height": 2560,
+          "bytes": 310405,
+          "sha256": "461043fc2ec5ab8119fcc0472a5d0fe245688bc8ff1e2da020d124a64bb0a8f9",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-1920.webp",
+          "format": "webp",
+          "width": 1920,
+          "height": 2560,
+          "bytes": 433552,
+          "sha256": "c58849990dba9cd2d8502c57ee8a8f3ef15d940b534f4f8f1f679704fe12dbae",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "file": "pines-interior-1920.jpg",
+          "format": "jpg",
+          "width": 1920,
+          "height": 2560,
+          "bytes": 897138,
+          "sha256": "c5ba734251f01710a757bfe3249f34b440bc9fcbc1135a743f5d8b3b431b31c6",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        }
+      ]
+    },
+    {
+      "key": "interior",
+      "description": "Дом Имзов / интерьер",
+      "source": {
+        "kind": "provided-figma-embedded-copy",
+        "file": "interior.jpg",
+        "width": 4000,
+        "height": 3000,
+        "orientation": 1,
+        "orientedWidth": 4000,
+        "orientedHeight": 3000,
+        "bytes": 3362424,
+        "sha1": "183b7b49ed5ec14318ad8b06b22f5684f891b859",
+        "sha256": "c5642bf4427a10aecb0d80ad28e643e52d257b63750529cbdd89032868ff2da0",
+        "verifiedInputSha1": "183b7b49ed5ec14318ad8b06b22f5684f891b859",
+        "matchesVerifiedInputSha1": true,
+        "suppliedRegistrySha1": "183b7b49ed5ec14318ad8b06b22f5684f891b859",
+        "matchesSuppliedEmbeddedSha1": true,
+        "knownUpstreamSha1": "183b7b49ed5ec14318ad8b06b22f5684f891b859",
+        "matchesKnownUpstreamSha1": true
+      },
+      "attribution": {
+        "author": "edward stojakovic",
+        "title": "Eames House Interior.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eames_House_Interior.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "registryReference": "registry.json#interior"
+      },
+      "changes": [
+        "EXIF orientation normalized, where present; original aspect ratio retained.",
+        "Resized without upscaling using Lanczos3 and converted to sRGB.",
+        "Re-encoded as AVIF, WebP and progressive JPEG; no baked-in crop, retouching or generated content.",
+        "EXIF and other embedded metadata removed; authorship and licensing retained in registry.json and the credits page.",
+        "Responsive image variants retain the same Creative Commons license as the source, including ShareAlike where applicable."
+      ],
+      "variants": [
+        {
+          "file": "interior-480.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 360,
+          "bytes": 37990,
+          "sha256": "ba6abf11ed95e68e41a68683a7c4bf77359d1a49733c58501fd0f4789113ef32",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-480.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 41754,
+          "sha256": "cf7e526d4a322b0d9ee0dfb87b323e9c1093ee99377b3b5f36375a7e562ea98a",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-480.jpg",
+          "format": "jpg",
+          "width": 480,
+          "height": 360,
+          "bytes": 61964,
+          "sha256": "3b4538f880e3901370f5c2fc98077917257b72a55867662da73988532c5a88e0",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-800.avif",
+          "format": "avif",
+          "width": 800,
+          "height": 600,
+          "bytes": 83097,
+          "sha256": "d56a4a1a53383f1631ff4298b798b1e191c174fdec125105531ee2226d39390c",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-800.webp",
+          "format": "webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 88962,
+          "sha256": "cef7cd6c5d7dbcc4d2fc2e874605f69b91198154945390bf6a686ab1f6e772c2",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-800.jpg",
+          "format": "jpg",
+          "width": 800,
+          "height": 600,
+          "bytes": 138616,
+          "sha256": "a1ab9e0652a8112690991279da1a2915b3ba2a28e431ff9ee251fe625accec6b",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-1280.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 960,
+          "bytes": 175164,
+          "sha256": "8f5d8fda8d4d0d113308a6847b4744aae5be01a47c606fa286d3da93246450f9",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-1280.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 186122,
+          "sha256": "9f8dbb8530d5ef27e8743c902fa07c7ba23bbc5dc5c22d7d863b9a1e0de16d3e",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-1280.jpg",
+          "format": "jpg",
+          "width": 1280,
+          "height": 960,
+          "bytes": 303089,
+          "sha256": "2ed8b77f1560cec34aab3c4086bc3e14af9780c943e02827c214b4fc36e75fd2",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-1920.avif",
+          "format": "avif",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 342155,
+          "sha256": "e3ddef5fdcf3bed4529483fd8fd422862f803c6cf419ba84581cf362b517f4f3",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-1920.webp",
+          "format": "webp",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 340896,
+          "sha256": "83d0d98aed5735b4ae8d7d2fecf4cf4e92967a0498313f7f81075e608a2b94d0",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-1920.jpg",
+          "format": "jpg",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 578507,
+          "sha256": "aa6d0f47f4bff8d023fb08b01e9ae1ab338162218e55b5e7f3e26d7c05cd5cb6",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-2560.avif",
+          "format": "avif",
+          "width": 2560,
+          "height": 1920,
+          "bytes": 558060,
+          "sha256": "e9826b74aba2cff9a129a5184979a4a9d9169a03f6875c3658a1221f9799addf",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-2560.webp",
+          "format": "webp",
+          "width": 2560,
+          "height": 1920,
+          "bytes": 509698,
+          "sha256": "6063623f8088e6b70f65a15ce6612388dee8e816a664d5c5d5bd1b736fb29632",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "interior-2560.jpg",
+          "format": "jpg",
+          "width": 2560,
+          "height": 1920,
+          "bytes": 905842,
+          "sha256": "d237e38c7f7e9646cf799b9a0882c3e4e398070503eb0c99e8d2b5abcd7145c8",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      ]
+    },
+    {
+      "key": "eames-detail",
+      "description": "Дом Имзов / второй ракурс",
+      "source": {
+        "kind": "provided-figma-embedded-copy",
+        "file": "eames-detail.jpg",
+        "width": 4000,
+        "height": 3000,
+        "orientation": 1,
+        "orientedWidth": 4000,
+        "orientedHeight": 3000,
+        "bytes": 4317130,
+        "sha1": "b4ff4fee085bb4b6d1788709f7fcdd290374f43a",
+        "sha256": "e52a51337f59f6f4be71b63534a2314ac8900bf62fd9e3e4d6a6b85de86026ad",
+        "verifiedInputSha1": "b4ff4fee085bb4b6d1788709f7fcdd290374f43a",
+        "matchesVerifiedInputSha1": true,
+        "suppliedRegistrySha1": "b4ff4fee085bb4b6d1788709f7fcdd290374f43a",
+        "matchesSuppliedEmbeddedSha1": true,
+        "knownUpstreamSha1": "b4ff4fee085bb4b6d1788709f7fcdd290374f43a",
+        "matchesKnownUpstreamSha1": true
+      },
+      "attribution": {
+        "author": "edward stojakovic",
+        "title": "Eames House (14018540829).jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eames_House_%2814018540829%29.jpg",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "registryReference": "registry.json#eames-detail"
+      },
+      "changes": [
+        "EXIF orientation normalized, where present; original aspect ratio retained.",
+        "Resized without upscaling using Lanczos3 and converted to sRGB.",
+        "Re-encoded as AVIF, WebP and progressive JPEG; no baked-in crop, retouching or generated content.",
+        "EXIF and other embedded metadata removed; authorship and licensing retained in registry.json and the credits page.",
+        "Responsive image variants retain the same Creative Commons license as the source, including ShareAlike where applicable."
+      ],
+      "variants": [
+        {
+          "file": "eames-detail-480.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 360,
+          "bytes": 28745,
+          "sha256": "f70f13efca8f2a7ed22f6da291cf15a6298588e88668d67cf00757f517596fcb",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-480.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 45462,
+          "sha256": "594f7d4e20cb595d97a5d11633a01cbe3df980c1e62145e7760d3a61b2f90ad4",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-480.jpg",
+          "format": "jpg",
+          "width": 480,
+          "height": 360,
+          "bytes": 63945,
+          "sha256": "721edc617eba510e196179b82bacfe8cd14340a74e17000fb74b19375addd416",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-800.avif",
+          "format": "avif",
+          "width": 800,
+          "height": 600,
+          "bytes": 72324,
+          "sha256": "9610818f03e5a7d3a0461a7c85364fcaed74e41aa84fe76a3eefbfbb551c1f74",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-800.webp",
+          "format": "webp",
+          "width": 800,
+          "height": 600,
+          "bytes": 112276,
+          "sha256": "78c5f2fedc9f182842d3b0e52685794f36825902d376a001c159ed81488687b8",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-800.jpg",
+          "format": "jpg",
+          "width": 800,
+          "height": 600,
+          "bytes": 156478,
+          "sha256": "a0e485087b8b83a259ab1fd0b7bd4ecf4e25e9a51feecc84722a95b880254475",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-1280.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 960,
+          "bytes": 180294,
+          "sha256": "e78230819a0ea657e4bd096ae5c549fdc28596965292ea1bd61c509bd3d917f8",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-1280.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 279026,
+          "sha256": "001d747bdab380d40e6661dd74cfd23c89a4ed6e7d7fe210cccdf14d83c7ebe7",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-1280.jpg",
+          "format": "jpg",
+          "width": 1280,
+          "height": 960,
+          "bytes": 379056,
+          "sha256": "0da517a7de668c69982b9e69f69fad961b67e8444ffe42873d71528b462a920e",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-1920.avif",
+          "format": "avif",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 381229,
+          "sha256": "e00602afd2888ad86f804cbf087101e25e422279863629942db39f605055c486",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-1920.webp",
+          "format": "webp",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 584682,
+          "sha256": "df28b72bd4f6f50551fd71600d2046ceb0f1b43faea993b9c07d7ac7d9421ecc",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-1920.jpg",
+          "format": "jpg",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 787299,
+          "sha256": "dca715f65faaa02cad45b146ea6b1398d9e36d7a61d16c6cdd3acebbdcce1dfd",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-2560.avif",
+          "format": "avif",
+          "width": 2560,
+          "height": 1920,
+          "bytes": 590206,
+          "sha256": "a137d83dead4ec01fd41a9c2f06efac97dd313519ef28792075c75c89e54bdb8",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-2560.webp",
+          "format": "webp",
+          "width": 2560,
+          "height": 1920,
+          "bytes": 921640,
+          "sha256": "dd7a13af301d4242b01e83bed99127d683c088227bffbe13660e6c0818192c03",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        },
+        {
+          "file": "eames-detail-2560.jpg",
+          "format": "jpg",
+          "width": 2560,
+          "height": 1920,
+          "bytes": 1257267,
+          "sha256": "df69563877b99ebfb42609cd2b915fed98661146dae887c8c407c38ce0cb15d4",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+        }
+      ]
+    },
+    {
+      "key": "field",
+      "description": "Дом Фарнсуорт / экстерьер",
+      "source": {
+        "kind": "provided-figma-embedded-copy",
+        "file": "field.jpg",
+        "width": 4096,
+        "height": 2730,
+        "orientation": 1,
+        "orientedWidth": 4096,
+        "orientedHeight": 2730,
+        "bytes": 4475939,
+        "sha1": "62d2de18d6d1b47189f3ef014486d85974ded3d6",
+        "sha256": "6f9b80db70216ca4638ee8b9ccf84b437a918bb9b06f3daac4c07ccaf41b90e0",
+        "verifiedInputSha1": "62d2de18d6d1b47189f3ef014486d85974ded3d6",
+        "matchesVerifiedInputSha1": true,
+        "suppliedRegistrySha1": "62d2de18d6d1b47189f3ef014486d85974ded3d6",
+        "matchesSuppliedEmbeddedSha1": true,
+        "knownUpstreamSha1": "49f9c2d2a8b94af9e7a85f74b3a6929b0f9e7c90",
+        "matchesKnownUpstreamSha1": false
+      },
+      "attribution": {
+        "author": "Victor Grigas",
+        "title": "Approaching Farnsworth House by Mies Van Der Rohe-2.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Approaching_Farnsworth_House_by_Mies_Van_Der_Rohe-2.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "registryReference": "registry.json#field"
+      },
+      "changes": [
+        "EXIF orientation normalized, where present; original aspect ratio retained.",
+        "Resized without upscaling using Lanczos3 and converted to sRGB.",
+        "Re-encoded as AVIF, WebP and progressive JPEG; no baked-in crop, retouching or generated content.",
+        "EXIF and other embedded metadata removed; authorship and licensing retained in registry.json and the credits page.",
+        "Responsive image variants retain the same Creative Commons license as the source, including ShareAlike where applicable."
+      ],
+      "variants": [
+        {
+          "file": "field-480.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 320,
+          "bytes": 64233,
+          "sha256": "4b0dc051196b0a9fa3e77f984ecf760a9bc2b35fc1fb103f2537ada0c2fb14e8",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-480.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 71828,
+          "sha256": "a235fecbb060215d2c8dec88b6b68ceb523b86524cc36f1f5c5ab33e5a085856",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-480.jpg",
+          "format": "jpg",
+          "width": 480,
+          "height": 320,
+          "bytes": 93258,
+          "sha256": "583cb5b1713e5e9ba011b73273236d30864f403efe09a55a11188c0a6cae911a",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-800.avif",
+          "format": "avif",
+          "width": 800,
+          "height": 533,
+          "bytes": 168502,
+          "sha256": "665d4f6c3b364b314393112532fa55a6dc7efcec2252477e1e573eedac777401",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-800.webp",
+          "format": "webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 187180,
+          "sha256": "a6a2438e460689aceea982e3a7d88f043ea7a6b24ed002240820ed8deece7d93",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-800.jpg",
+          "format": "jpg",
+          "width": 800,
+          "height": 533,
+          "bytes": 249194,
+          "sha256": "cf13c2194324b374e87ab3272b44ff8f32fe9478bddbfeeedd6e4b07f5f519ef",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-1280.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 853,
+          "bytes": 411782,
+          "sha256": "ec84a8e82773495089178d4ef863e7b131b5cdb633cc7aef36cb6f2bf55803c2",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-1280.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 458888,
+          "sha256": "e0352de0c5451339b3b558ef97bfcd93f477d49644ad8260a77bac13dac2ad6d",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-1280.jpg",
+          "format": "jpg",
+          "width": 1280,
+          "height": 853,
+          "bytes": 621761,
+          "sha256": "218b35701f23eda58ed3414f853f0ed34504ad33dc9fdaea235d21a415bb5e85",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-1920.avif",
+          "format": "avif",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 838010,
+          "sha256": "f28ec936688b5f715612ec133a5c7422c01a75348bc9c98d4a6a47fb7333a26d",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-1920.webp",
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 966414,
+          "sha256": "74867a1d819c4c855069f6820e849f37a4394041bfa74e76e1cea7b5277c8dc5",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-1920.jpg",
+          "format": "jpg",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 1245463,
+          "sha256": "aee96d3b273c099edc797cd932ed5b9ffabeaa886929b3e72c9f9559a9e30d88",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-2560.avif",
+          "format": "avif",
+          "width": 2560,
+          "height": 1706,
+          "bytes": 1326851,
+          "sha256": "63027fce8be791e0db51e879f8d1d35248db6ac97db62601044c964f91f1c847",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-2560.webp",
+          "format": "webp",
+          "width": 2560,
+          "height": 1706,
+          "bytes": 1544552,
+          "sha256": "dd4e3af2a0273f443f3c5dfa6e82379f5ac9270f3830990e029fc61247fd9f7d",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "field-2560.jpg",
+          "format": "jpg",
+          "width": 2560,
+          "height": 1706,
+          "bytes": 1992713,
+          "sha256": "bef2b919755a72fad7558d128d363b33f3ff06db3d16ed864b89ad84eebfc710",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "key": "farnsworth-detail",
+      "description": "Дом Фарнсуорт / интерьер",
+      "source": {
+        "kind": "provided-figma-embedded-copy",
+        "file": "farnsworth-detail.jpg",
+        "width": 4096,
+        "height": 2730,
+        "orientation": 1,
+        "orientedWidth": 4096,
+        "orientedHeight": 2730,
+        "bytes": 3007702,
+        "sha1": "9672eba347c174e96cd5946a7b9fa6641bc61656",
+        "sha256": "73d6397739e9c8f66aa52b6614edf23fa38efc7ec890560b067a2fa378283c68",
+        "verifiedInputSha1": "9672eba347c174e96cd5946a7b9fa6641bc61656",
+        "matchesVerifiedInputSha1": true,
+        "suppliedRegistrySha1": "9672eba347c174e96cd5946a7b9fa6641bc61656",
+        "matchesSuppliedEmbeddedSha1": true,
+        "knownUpstreamSha1": "d4cda72e611dda69076b5f97d703a19ec7266df0",
+        "matchesKnownUpstreamSha1": false
+      },
+      "attribution": {
+        "author": "Victor Grigas",
+        "title": "Farnsworth House by Mies Van Der Rohe - interior.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farnsworth_House_by_Mies_Van_Der_Rohe_-_interior.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "registryReference": "registry.json#farnsworth-detail"
+      },
+      "changes": [
+        "EXIF orientation normalized, where present; original aspect ratio retained.",
+        "Resized without upscaling using Lanczos3 and converted to sRGB.",
+        "Re-encoded as AVIF, WebP and progressive JPEG; no baked-in crop, retouching or generated content.",
+        "EXIF and other embedded metadata removed; authorship and licensing retained in registry.json and the credits page.",
+        "Responsive image variants retain the same Creative Commons license as the source, including ShareAlike where applicable."
+      ],
+      "variants": [
+        {
+          "file": "farnsworth-detail-480.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 320,
+          "bytes": 23979,
+          "sha256": "85fb57e1f7f9cec848f29ca0fb0bcb9d84fac23d7c9d12d3aac4b88a5126aa01",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-480.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 39084,
+          "sha256": "a0ba38d02c1e3209e9948a044e683b7af1f4b71a6a50dd0bdfa3287113d87809",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-480.jpg",
+          "format": "jpg",
+          "width": 480,
+          "height": 320,
+          "bytes": 57781,
+          "sha256": "bfe9cd87ec61822db747bf6275b1f6d5dca4616fbb272204312bf89488543f55",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-800.avif",
+          "format": "avif",
+          "width": 800,
+          "height": 533,
+          "bytes": 59731,
+          "sha256": "84e08232e6194bce9782a8f2cb33ec0e8f088c9abbb9d3385f3b04087471fc5a",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-800.webp",
+          "format": "webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 98464,
+          "sha256": "8a2871a7540a72dd876e317c123df4a59a00fc841aa6a86f72e701571de26558",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-800.jpg",
+          "format": "jpg",
+          "width": 800,
+          "height": 533,
+          "bytes": 149430,
+          "sha256": "afcc6a0e430cc1f627d4aacc57a017cd581a3bdc970c3d2c4939d6a7f400dc6f",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-1280.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 853,
+          "bytes": 147139,
+          "sha256": "4fa2197b2ca1c60b065472385309eaafb66bd64c53da3aebea3753c222227d6f",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-1280.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 239460,
+          "sha256": "032cb309d9f846596261659898c8a59bc19d4d44fd726f80356a68f7500a5cb5",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-1280.jpg",
+          "format": "jpg",
+          "width": 1280,
+          "height": 853,
+          "bytes": 367956,
+          "sha256": "b28a085c4eb0c2b4bf74f989008d53fee12121aefb377a88ba623e691fddfebb",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-1920.avif",
+          "format": "avif",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 309559,
+          "sha256": "326d717539356eaaac856c31020d6fd6dcfe5da41f8cf82e123a54880f063a55",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-1920.webp",
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 499464,
+          "sha256": "837a994dea3a59f066ce9e93ba92f2cd46c8710092b58ca526f56c8f7c151052",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-1920.jpg",
+          "format": "jpg",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 746093,
+          "sha256": "0ff3ac36d7adc667f7d3cff19f2fb4df26a6f65b6137e88fdde56b70588cccd3",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-2560.avif",
+          "format": "avif",
+          "width": 2560,
+          "height": 1706,
+          "bytes": 503671,
+          "sha256": "b5461b47012b4735723943bf12d1aa62f3a1fa47d3c2da5a28e75c2de83ca9a0",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-2560.webp",
+          "format": "webp",
+          "width": 2560,
+          "height": 1706,
+          "bytes": 821068,
+          "sha256": "357710aee6605a4fe22b06093c3635a7f3cce6fd3405194ad84e67520af17a7a",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "farnsworth-detail-2560.jpg",
+          "format": "jpg",
+          "width": 2560,
+          "height": 1706,
+          "bytes": 1211022,
+          "sha256": "e33ac5f6a8c6f358ac79a3b09542dcffd848adff99672664f98e2017c8471b20",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    },
+    {
+      "key": "apartment",
+      "description": "Вилла Тугендхат / садовый фасад",
+      "source": {
+        "kind": "wikimedia-commons-original",
+        "file": "apartment.jpg",
+        "width": 5568,
+        "height": 3712,
+        "orientation": 1,
+        "orientedWidth": 5568,
+        "orientedHeight": 3712,
+        "bytes": 15642298,
+        "sha1": "44ca09a7bc17277b9cc0c9e43abb90afad2d09e7",
+        "sha256": "9a51d1ecded00b0309b1e98f373b73a98ff82382a3ba9c5ef9b0c3dc850aa555",
+        "verifiedInputSha1": "44ca09a7bc17277b9cc0c9e43abb90afad2d09e7",
+        "matchesVerifiedInputSha1": true,
+        "suppliedRegistrySha1": null,
+        "matchesSuppliedEmbeddedSha1": null,
+        "knownUpstreamSha1": "44ca09a7bc17277b9cc0c9e43abb90afad2d09e7",
+        "matchesKnownUpstreamSha1": true
+      },
+      "attribution": {
+        "author": "Ben Skála",
+        "title": "Brno-vila-Tugendhat-ze-zahrady2023.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brno-vila-Tugendhat-ze-zahrady2023.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "registryReference": "registry.json#apartment"
+      },
+      "changes": [
+        "EXIF orientation normalized, where present; original aspect ratio retained.",
+        "Resized without upscaling using Lanczos3 and converted to sRGB.",
+        "Re-encoded as AVIF, WebP and progressive JPEG; no baked-in crop, retouching or generated content.",
+        "EXIF and other embedded metadata removed; authorship and licensing retained in registry.json and the credits page.",
+        "Responsive image variants retain the same Creative Commons license as the source, including ShareAlike where applicable."
+      ],
+      "variants": [
+        {
+          "file": "apartment-480.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 320,
+          "bytes": 36718,
+          "sha256": "2102311c7eb0b060c484a1f7122a026bdd4c6f7c150ce930c6a082cc14aba039",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-480.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 37724,
+          "sha256": "53be4ee5958e2e4406a6e646c30b18732cd585e7833b08f559c88536bb607122",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-480.jpg",
+          "format": "jpg",
+          "width": 480,
+          "height": 320,
+          "bytes": 48778,
+          "sha256": "62160baf83c5528e49779814002c067201fb205f2c261ef26cd4f86ee26e7051",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-800.avif",
+          "format": "avif",
+          "width": 800,
+          "height": 533,
+          "bytes": 98555,
+          "sha256": "07006b43128b4c8cde145bc8088c3c49a1f301ff0ade894135b38042a33e6b96",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-800.webp",
+          "format": "webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 101746,
+          "sha256": "7912d2f656a2e65be780ca5d2865f3a04a75c9d573fa06c518e9611548be229e",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-800.jpg",
+          "format": "jpg",
+          "width": 800,
+          "height": 533,
+          "bytes": 128155,
+          "sha256": "7d2f7de7dc100cc1d878416349ab6ddc98bf5a57d6646116e834bb794d465d5e",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-1280.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 853,
+          "bytes": 246387,
+          "sha256": "cf333a5b0ac5f43a4345c0e3de9ba4304aa1ebdd70dc3149f8e1c94185fb2f4a",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-1280.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 255252,
+          "sha256": "fb64e0223c3cb33db30db092b67054ded17014f80dfff346422e3e650fa60453",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-1280.jpg",
+          "format": "jpg",
+          "width": 1280,
+          "height": 853,
+          "bytes": 318948,
+          "sha256": "91586e241442207a17e9c3fc388bf4a786e0d94e6c3ff0581469c9e7ac3dbad3",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-1920.avif",
+          "format": "avif",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 528778,
+          "sha256": "484d6cff03ebfb33075e44a0079ec25148aae71acef1d4e1ba96b86ddf7e6e81",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-1920.webp",
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 542950,
+          "sha256": "045310dad16db2b630d295f3e4bbc05963101b5db946d1e085bb6ba2ca6f8370",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-1920.jpg",
+          "format": "jpg",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 685873,
+          "sha256": "cc026899490717ce7a0f5ff2497baf9222803d44cd9663378cde98be5c36ffc0",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-2560.avif",
+          "format": "avif",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 848833,
+          "sha256": "3e6b9d12eb9140d94ce531a0c1cddf7d2ba29c6213f9bf8ef5afc44e80e522eb",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-2560.webp",
+          "format": "webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 906638,
+          "sha256": "b599f62fb86fb4e9d5a996136f18cb739091edbbc35bd7f12c5533120b488445",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "file": "apartment-2560.jpg",
+          "format": "jpg",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 1140725,
+          "sha256": "c1563504352f322cb8ec1c0af77e51ab0f270d34fef27466b00289567348432c",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    {
+      "key": "tugendhat-detail",
+      "description": "Вилла Тугендхат / входной фасад с улицы Чернопольни",
+      "source": {
+        "kind": "wikimedia-commons-original",
+        "file": "tugendhat-detail.jpg",
+        "width": 3888,
+        "height": 2592,
+        "orientation": 1,
+        "orientedWidth": 3888,
+        "orientedHeight": 2592,
+        "bytes": 1493570,
+        "sha1": "f5080716911d579ee9c0728171f70d9eac66faaf",
+        "sha256": "5deb133b071d8a946b88f2e59b200ce04dd668842e35b43c2b5e2826ef244c2c",
+        "verifiedInputSha1": "f5080716911d579ee9c0728171f70d9eac66faaf",
+        "matchesVerifiedInputSha1": true,
+        "suppliedRegistrySha1": null,
+        "matchesSuppliedEmbeddedSha1": null,
+        "knownUpstreamSha1": "f5080716911d579ee9c0728171f70d9eac66faaf",
+        "matchesKnownUpstreamSha1": true
+      },
+      "attribution": {
+        "author": "Harold",
+        "title": "Brno, Černá Pole, Černopolní, vila Tugendhat (02).jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brno,_%C4%8Cern%C3%A1_Pole,_%C4%8Cernopoln%C3%AD,_vila_Tugendhat_(02).jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "registryReference": "registry.json#tugendhat-detail"
+      },
+      "changes": [
+        "EXIF orientation normalized, where present; original aspect ratio retained.",
+        "Resized without upscaling using Lanczos3 and converted to sRGB.",
+        "Re-encoded as AVIF, WebP and progressive JPEG; no baked-in crop, retouching or generated content.",
+        "EXIF and other embedded metadata removed; authorship and licensing retained in registry.json and the credits page.",
+        "Responsive image variants retain the same Creative Commons license as the source, including ShareAlike where applicable."
+      ],
+      "variants": [
+        {
+          "file": "tugendhat-detail-480.avif",
+          "format": "avif",
+          "width": 480,
+          "height": 320,
+          "bytes": 19074,
+          "sha256": "73f2a7a4a836c1d9c3ef748aabff6c942dea0b426d0ad7996706323629b1b0e2",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-480.webp",
+          "format": "webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 20394,
+          "sha256": "d35c7d5e586c17265acdeff8716bbdc9bc3b929376c6c9888fe66fbe6a79fb69",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-480.jpg",
+          "format": "jpg",
+          "width": 480,
+          "height": 320,
+          "bytes": 35754,
+          "sha256": "1407b97d6ffaa9ca9570bd4dc6823f2dec52ef7315a015700d2bad0934828214",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-800.avif",
+          "format": "avif",
+          "width": 800,
+          "height": 533,
+          "bytes": 48001,
+          "sha256": "759fcbc8e7250021ad65ccba5b41bb7cf500306576a4143eae53868932b00040",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-800.webp",
+          "format": "webp",
+          "width": 800,
+          "height": 533,
+          "bytes": 49030,
+          "sha256": "944fe2604cda00f068c8e957e1264c0eba6ea56a58d6c675ed5b6aed6cf9f3ce",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-800.jpg",
+          "format": "jpg",
+          "width": 800,
+          "height": 533,
+          "bytes": 88570,
+          "sha256": "0d9d34a7e156cc91fe9a09341633482684ef95e5d9f2016301877659e1359d80",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-1280.avif",
+          "format": "avif",
+          "width": 1280,
+          "height": 853,
+          "bytes": 108871,
+          "sha256": "b19b51c0253f6bbff28e7b5db54aa97938d97b4c9e2730ede49af3095ae0a6f1",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-1280.webp",
+          "format": "webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 105430,
+          "sha256": "56f851b366d1931741ed1afc10d226f3678d49c87ead420f723a61d990aa11e4",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-1280.jpg",
+          "format": "jpg",
+          "width": 1280,
+          "height": 853,
+          "bytes": 207606,
+          "sha256": "d4b066b1daba592325a5468121b4ce1cbe127d452fa43e6761081cbc72beaf0a",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-1920.avif",
+          "format": "avif",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 222073,
+          "sha256": "2ab3d178cdfa485c04a3677abdcbc02b6d55d87fae865ab35ceb698e4815e3b2",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-1920.webp",
+          "format": "webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 205762,
+          "sha256": "017bddffa26408490ee58d775627b072988c346ca3add5cf646b670e46e96465",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-1920.jpg",
+          "format": "jpg",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 417946,
+          "sha256": "36d1a44b03c61cfa0da0ec9018461c994a23f7505b2e68da1bde9a5befe4dc07",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-2560.avif",
+          "format": "avif",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 353711,
+          "sha256": "ef5053f5ad2b8558b664d562bb30de3e11086a4102debf362ad0b6d3d8cd8303",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-2560.webp",
+          "format": "webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 313362,
+          "sha256": "4268919f1a85e5c718178a6e9969a3aaa94c48e7689db7149a37b1e516051a7c",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "file": "tugendhat-detail-2560.jpg",
+          "format": "jpg",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 672469,
+          "sha256": "24b958de2609bdd483a71f538c84ccd657e4fba15cb09d0c6914e23898237532",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        }
+      ]
+    }
+  ]
+}

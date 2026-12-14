@@ -1,0 +1,122 @@
+{
+  "downloaded_on": "2026-12-14",
+  "distribution": "Official Google Fonts repository",
+  "upstream_projects": {
+    "Manrope": "https://github.com/googlefonts/manrope",
+    "Cormorant Garamond": "https://github.com/CatharsisFonts/Cormorant"
+  },
+  "fonts": [
+    {
+      "family": "Manrope",
+      "style": "normal",
+      "file": "manrope-variable.woff2",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/manrope/Manrope%5Bwght%5D.ttf",
+      "source_repository": "https://github.com/google/fonts",
+      "source_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "source_sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+      "source_git_blob_sha1": "75274da58537d6123b14f2cd0c355ad4681fc2b3",
+      "woff2_sha256": "4374306693d6c618db3561ae8b527c02575b694273987107668cad14d6fa8de0",
+      "source_bytes": 164700,
+      "woff2_bytes": 40756,
+      "glyph_count": 548,
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 200.0,
+          "default": 200.0,
+          "max": 800.0
+        }
+      ],
+      "license": "SIL Open Font License 1.1",
+      "license_file": "OFL-Manrope.txt",
+      "modifications": "Subset of the same official upstream TTF for Latin/Cyrillic text, punctuation and arrows, including restored U+2248 used in the approximate floor area; variable weight axis retained. Existing glyph outlines and advances unchanged at checked weights 400/600/700.",
+      "unicode_count": 458,
+      "prepared_from_implementation": "92b9d94",
+      "validated_russian_alphabet_including_yo": true
+    },
+    {
+      "family": "Cormorant Garamond",
+      "style": "normal",
+      "file": "cormorant-garamond-variable.woff2",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/cormorantgaramond/CormorantGaramond%5Bwght%5D.ttf",
+      "source_repository": "https://github.com/google/fonts",
+      "source_commit": "97b86ff6f36da243cc5de16185f9e82eebec2970",
+      "source_sha256": "b20b7d9626dd956b2c5e558692ad328b1f19e3275e2782db4fa07670d83f35e0",
+      "source_git_blob_sha1": "d992a83ce525c330fad3a19087746bcb2dc038ee",
+      "woff2_sha256": "2c2fe1e6bbc72ecf71940c4126ce46cba5a54ba4e992619dcd892e1626eefbd0",
+      "source_bytes": 1195560,
+      "woff2_bytes": 136244,
+      "glyph_count": 2000,
+      "axes": [
+        {
+          "tag": "wght",
+          "min": 300.0,
+          "default": 300.0,
+          "max": 700.0
+        }
+      ],
+      "license": "SIL Open Font License 1.1",
+      "license_file": "OFL-Cormorant-Garamond.txt",
+      "modifications": "Subset of the same official upstream TTF for Latin/Cyrillic text, punctuation and arrows, including restored U+2248 used in the approximate floor area; variable weight axis retained. Existing glyph outlines and advances unchanged at checked weights 400/600/700.",
+      "unicode_count": 703,
+      "prepared_from_implementation": "92b9d94",
+      "validated_russian_alphabet_including_yo": true
+    }
+  ],
+  "licenses": [
+    {
+      "file": "OFL-Manrope.txt",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/manrope/OFL.txt",
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "file": "OFL-Cormorant-Garamond.txt",
+      "source_url": "https://raw.githubusercontent.com/google/fonts/97b86ff6f36da243cc5de16185f9e82eebec2970/ofl/cormorantgaramond/OFL.txt",
+      "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
+    }
+  ],
+  "prepared_on": "2026-12-14",
+  "subset_validation": {
+    "date": "2026-12-14",
+    "reference_implementation": "5289630",
+    "donor_implementation": "92b9d94",
+    "browser": "Chrome for Testing 159.0.8154.59",
+    "method": "Only two WOFF2 responses replaced via Playwright route.fulfill in unchanged reference HTML/CSS. Compared all visible element and text-range geometry.",
+    "viewports_css_px": [
+      1440,
+      768,
+      390
+    ],
+    "device_pixel_ratio": 1,
+    "page_viewport_pairs": 36,
+    "identical_geometry_pairs": 36,
+    "pixel_identical_fullpage_home_widths": [
+      1440,
+      390
+    ],
+    "missing_current_html_text_attribute_characters": 0,
+    "evidence_report_names": [
+      "font-audit.json",
+      "font-copyright-audit.json",
+      "font-browser-audit.json",
+      "font-screenshot-comparison.json"
+    ],
+    "scope": "Historical comparison before restoration of U+2248 in final release; previous 0-missing claim preceded the updated approximate floor-area label."
+  },
+  "runtime_external_network_requests": 0,
+  "release_glyph_correction": {
+    "base_commit": "371e25a",
+    "date": "2026-12-14",
+    "reason": "U+2248 (≈) was absent from both earlier subsets and was falling back to the platform font in the Farnsworth area. Restored from the already verified official TTF.",
+    "new_total_bytes": 177000,
+    "additional_bytes": 1372,
+    "old_characters_retained": true,
+    "existing_outlines_advances_and_vertical_metrics_unchanged": true,
+    "weights_checked": [
+      400,
+      600,
+      700
+    ],
+    "browser_geometry_validation": "See final release QA."
+  }
+}
